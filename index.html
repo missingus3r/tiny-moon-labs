@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiny Moon Labs — productos de IA y sistemas de IA a medida en Uruguay</title>
+<meta name="description" content="Tiny Moon Labs es un laboratorio de Montevideo, Uruguay, que construye productos de software abiertos para la era de los modelos de IA: Friday, un asistente personal sobre Claude Code, y Capsule, una red libre y descentralizada para compartir archivos y publicar sitios. También diseña e implementa sistemas de IA a medida para empresas públicas y privadas de Uruguay y para personas: agentes, modelos en servidores propios, APIs de IA y asistentes con datos internos.">
+<meta name="keywords" content="Tiny Moon Labs, TML, inteligencia artificial, IA, LLM, modelos de lenguaje, agentes de IA, asistente personal, Claude Code, Friday, Capsule, AA Tube, AA Disney, Android Auto, archivo en vidrio, almacenamiento en vidrio, Project Silica, mano biónica, mano robótica, electromiografía, EMG, red descentralizada, código abierto, open source, Uruguay, Montevideo, Latinoamérica, IA a medida, empresa de inteligencia artificial Uruguay, implementar IA en empresas, consultoría IA Montevideo, sistemas de agentes, harness de agentes, LLM local, vLLM, Ollama, LM Studio, FastAPI, API de IA, RAG, IA sector público Uruguay">
+<meta name="author" content="Tiny Moon Labs">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#07090f">
+<link rel="canonical" href="https://tinymoonlabs.com/">
+<link rel="alternate" hreflang="es" href="https://tinymoonlabs.com/">
+<link rel="alternate" hreflang="x-default" href="https://tinymoonlabs.com/">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt">
+<meta name="geo.region" content="UY-MO">
+<meta name="geo.placename" content="Montevideo">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tiny Moon Labs">
+<meta property="og:locale" content="es_UY">
+<meta property="og:url" content="https://tinymoonlabs.com/">
+<meta property="og:title" content="Tiny Moon Labs — productos para la era de los modelos">
+<meta property="og:description" content="Laboratorio de Montevideo que construye productos de software abiertos (Friday, Capsule) y sistemas de IA a medida para empresas, organismos y personas de Uruguay.">
+<meta property="og:image" content="https://tinymoonlabs.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tiny Moon Labs — Productos para la era de los modelos">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tiny Moon Labs — productos para la era de los modelos">
+<meta name="twitter:description" content="Productos de IA abiertos y sistemas de IA a medida para empresas, organismos y personas de Uruguay.">
+<meta name="twitter:image" content="https://tinymoonlabs.com/assets/og.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://tinymoonlabs.com/#org",
+   "name": "Tiny Moon Labs",
+   "alternateName": [
+    "TML",
+    "Tiny Moon Lab"
+   ],
+   "url": "https://tinymoonlabs.com/",
+   "logo": "https://tinymoonlabs.com/apple-touch-icon.png",
+   "image": "https://tinymoonlabs.com/assets/og.jpg",
+   "description": "Tiny Moon Labs es un laboratorio de Montevideo, Uruguay, que construye productos de software abiertos para la era de los modelos de IA: Friday, un asistente personal sobre Claude Code, y Capsule, una red libre y descentralizada para compartir archivos y publicar sitios.",
+   "foundingDate": "2026",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Montevideo",
+    "addressCountry": "UY"
+   },
+   "areaServed": [{"@type": "Country", "name": "Uruguay"}, {"@type": "Place", "name": "Latin America"}],
+   "knowsAbout": ["inteligencia artificial", "agentes de IA", "harnesses de agentes", "modelos de lenguaje", "LLM on-premise", "vLLM", "Ollama", "LM Studio", "FastAPI", "RAG", "Claude Code", "software de código abierto"],
+   "makesOffer": {"@type": "Offer", "itemOffered": {"@id": "https://tinymoonlabs.com/a-medida.html#servicio"}, "url": "https://tinymoonlabs.com/a-medida.html", "areaServed": "UY"},
+   "sameAs": [
+    "https://github.com/missingus3r",
+    "https://github.com/missingus3r/tml-the-hub",
+    "https://tml.uy",
+    "https://tml.com.uy"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://tinymoonlabs.com/#site",
+   "url": "https://tinymoonlabs.com/",
+   "name": "Tiny Moon Labs",
+   "inLanguage": "es",
+   "publisher": {
+    "@id": "https://tinymoonlabs.com/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "Friday",
+   "url": "https://missingus3r.github.io/friday-showcase/",
+   "applicationCategory": "ProductivityApplication",
+   "operatingSystem": "Linux",
+   "isAccessibleForFree": true,
+   "description": "Asistente personal autónomo construido sobre Claude Code que trabaja de día y de noche y conversa por Telegram: tareas programadas, memoria persistente y un cuaderno de reglas que aprende de cada error.",
+   "image": "https://tinymoonlabs.com/assets/friday-logo.png",
+   "sameAs": [
+    "https://github.com/missingus3r/friday-showcase"
+   ],
+   "publisher": {
+    "@id": "https://tinymoonlabs.com/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "Capsule",
+   "url": "https://missingus3r.github.io/CAPSULE/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Web",
+   "isAccessibleForFree": true,
+   "description": "Red libre y descentralizada para mandar archivos y publicar sitios .capsule sin cuenta: cifrado en el navegador, identidades Ed25519 y funcionamiento sin Internet en red local o en un pendrive.",
+   "image": "https://tinymoonlabs.com/assets/capsule-mark.svg",
+   "sameAs": [
+    "https://github.com/missingus3r/CAPSULE"
+   ],
+   "publisher": {
+    "@id": "https://tinymoonlabs.com/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "AA Tube",
+   "url": "https://github.com/missingus3r/aa-tube",
+   "applicationCategory": "MultimediaApplication",
+   "operatingSystem": "Android",
+   "isAccessibleForFree": true,
+   "description": "App para Android que muestra YouTube en la pantalla de Android Auto, con la cuenta del usuario, para usar con el auto estacionado: al moverse el auto la pantalla se cierra y el audio sigue.",
+   "image": "https://tinymoonlabs.com/assets/aa-tube.svg",
+   "sameAs": [
+    "https://github.com/missingus3r/aa-tube"
+   ],
+   "publisher": {
+    "@id": "https://tinymoonlabs.com/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "AA Disney",
+   "url": "https://github.com/missingus3r/aa-disney",
+   "applicationCategory": "MultimediaApplication",
+   "operatingSystem": "Android",
+   "isAccessibleForFree": true,
+   "description": "App para Android que muestra Disney+ en la pantalla de Android Auto, con la cuenta del usuario, para usar con el auto estacionado: al moverse el auto la pantalla se cierra y el audio sigue.",
+   "image": "https://tinymoonlabs.com/assets/aa-disney.svg",
+   "sameAs": [
+    "https://github.com/missingus3r/aa-disney"
+   ],
+   "publisher": {
+    "@id": "https://tinymoonlabs.com/#org"
+   }
+  },
+  {
+   "@type": "WebApplication",
+   "name": "Archivo en vidrio",
+   "url": "https://tinymoonlabs.com/vidrio.html",
+   "applicationCategory": "EducationalApplication",
+   "operatingSystem": "Web",
+   "isAccessibleForFree": true,
+   "description": "Demo y posible proyecto futuro: simulación 3D interactiva de una máquina para grabar datos dentro de vidrio con un láser y leerlos con una cámara, inspirada en Microsoft Project Silica, con lista de partes y precios en Uruguay y el armado paso a paso.",
+   "image": "https://tinymoonlabs.com/grabador-5d/favicon.svg",
+   "sameAs": [
+    "https://github.com/missingus3r/archivo-en-vidrio"
+   ],
+   "publisher": {
+    "@id": "https://tinymoonlabs.com/#org"
+   }
+  },
+  {
+   "@type": "WebApplication",
+   "name": "Mano biónica",
+   "url": "https://tinymoonlabs.com/mano.html",
+   "applicationCategory": "EducationalApplication",
+   "operatingSystem": "Web",
+   "isAccessibleForFree": true,
+   "description": "Demo y posible proyecto futuro: simulación 3D interactiva de una mano robótica de 17 grados de libertad, con los servos adentro, controlada con las señales eléctricas de los músculos del antebrazo (EMG), con lista de partes y precios en Uruguay, armado paso a paso y control con la propia mano por cámara web o Leap Motion.",
+   "image": "https://tinymoonlabs.com/mano-bionica/favicon.svg",
+   "sameAs": [
+    "https://github.com/missingus3r/mano-bionica"
+   ],
+   "publisher": {
+    "@id": "https://tinymoonlabs.com/#org"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {"@type": "Question", "name": "¿Hacen sistemas de IA a medida para empresas?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Tiny Moon Labs diseña e implementa agentes, modelos de IA en servidores propios (vLLM, Ollama, LM Studio), APIs de IA con FastAPI y asistentes con datos internos, para empresas públicas y privadas de Uruguay y para personas. Detalle y formulario: https://tinymoonlabs.com/a-medida.html"}},
+    {
+     "@type": "Question",
+     "name": "¿Qué es Tiny Moon Labs?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Un laboratorio chico, en Montevideo, que construye productos de software y los publica abiertos para que cualquiera los use."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Por qué ahora?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Porque los modelos de lenguaje ya son capaces de sostener trabajo real, y casi todo lo que los rodea está todavía por construirse."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Y si un modelo se equivoca?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Se va a equivocar. Por eso diseñamos nuestros productos para que el error se vea, se corrija y no se repita."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo ver el código?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Los repositorios de todos nuestros productos son públicos, en GitHub."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto cuestan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Los productos son abiertos y se pueden usar libremente. Los sistemas de IA a medida para empresas, organismos y personas se cotizan según el proyecto, y la primera charla es sin costo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo proponer una idea o colaborar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Abre un issue o un pull request en el repositorio de cualquiera de los productos; leemos todo."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..800;1,400..800&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{ --bg:#07090f; --bg2:#0c101a; --ink:#f5f1e8; --soft:#a9a59b; --rule:rgba(245,241,232,.14); --teal:#3fd0b6; --gold:#f6c96b; --violet:#8b7bff; --blue:#5aa9ff; --red:#ff8a65;
+    --serif:"Playfair Display", Georgia, serif; --sans:"Karla", system-ui, sans-serif; --mono:ui-monospace, "Cascadia Code", Consolas, Menlo, monospace; }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:var(--bg)}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px;position:relative}
+  .eyebrow{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);font-weight:500}
+  h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.015em}
+  .btn{position:relative;z-index:5;display:inline-block;white-space:nowrap;background:linear-gradient(100deg,var(--teal),#8ae6cf);color:#04130f;text-decoration:none;border-radius:99px;padding:12px 24px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;border:0;cursor:pointer;box-shadow:0 8px 30px -8px rgba(63,208,182,.6);transition:transform .2s, box-shadow .2s, background .2s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 40px -8px rgba(63,208,182,.85)}
+  .btn.ghost{background:rgba(255,255,255,.04);color:var(--ink);box-shadow:inset 0 0 0 1px rgba(245,241,232,.35)}
+  .btn.ghost:hover{background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1px var(--ink)}
+
+  header{display:flex;justify-content:space-between;align-items:center;padding:20px 28px;max-width:1120px;margin:0 auto;position:relative;z-index:6}
+  header .logo{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:20px;white-space:nowrap}
+  header nav a{color:var(--ink);text-decoration:none;margin-left:22px;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+  header nav a:not(.btn):hover{color:var(--teal)}
+
+  /* the traveller: one moon that follows a dotted road down the whole page */
+  #road{position:absolute;top:0;left:0;width:100%;pointer-events:none;z-index:4;overflow:visible}
+  #road path{fill:none;stroke:var(--gold);stroke-width:1.4;stroke-dasharray:2 9;stroke-linecap:round;opacity:.45}
+  #traveller{position:absolute;top:0;left:0;width:74px;height:74px;z-index:5;pointer-events:none;will-change:transform;filter:drop-shadow(0 0 16px rgba(246,201,107,.6)) drop-shadow(0 0 46px rgba(246,201,107,.28))}
+
+  /* hero: a night sky, three drifting lights and the flowing paths */
+  .hero{text-align:center;position:relative;overflow:hidden;margin-top:-84px;padding:calc(84px + 11vh) 0 17vh;min-height:100vh;display:flex;flex-direction:column;justify-content:center}
+  .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:30%;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+  .hero .wrap{z-index:2}
+  .hero h1{font-size:clamp(46px,7.6vw,108px);line-height:.98;max-width:13ch;margin:0 auto}
+  .hero h1 em{background:linear-gradient(100deg,var(--teal) 10%,var(--gold) 90%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em}
+  .hero p{max-width:46ch;margin:22px auto 24px;color:#cfcabf;font-size:18px}
+  .hero .btn{margin:6px 2px}
+  .stars{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  .aurora{position:absolute;inset:0;pointer-events:none;filter:blur(90px);opacity:.75}
+  .aurora i{position:absolute;border-radius:50%}
+  .aurora i:nth-child(1){width:46vw;height:46vw;left:-8vw;top:-6vw;background:radial-gradient(circle,rgba(63,208,182,.75),transparent 65%)}
+  .aurora i:nth-child(2){width:42vw;height:42vw;right:-6vw;top:8vh;background:radial-gradient(circle,rgba(139,123,255,.75),transparent 65%)}
+  .aurora i:nth-child(3){width:38vw;height:38vw;left:32vw;bottom:-18vw;background:radial-gradient(circle,rgba(246,201,107,.5),transparent 65%)}
+  /* flowing paths behind the hero and the closing band (Background Paths, 21st.dev) */
+  .paths{position:absolute;inset:0;pointer-events:none;opacity:.55;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+  .paths svg{position:absolute;inset:0;width:100%;height:100%}
+  .paths path{stroke:var(--teal);vector-effect:non-scaling-stroke}
+  .paths path:nth-child(3n){stroke:var(--gold)}
+  .paths path:nth-child(5n){stroke:var(--violet)}
+  /* en el hero las líneas van más tenues y desenfocadas para que se lea el texto de adelante */
+  .hero .paths{opacity:.26;filter:blur(1.6px)}
+
+  .logos{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:18px 0;display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;font-family:var(--serif);font-style:italic;color:var(--soft);font-size:18px}
+
+  /* bands: each one is lit from a different side */
+  .band{padding:12vh 0;position:relative;overflow:clip}
+  .mint{background:radial-gradient(70% 70% at 50% 0%,rgba(63,208,182,.16),transparent 70%)}
+  .butter{background:radial-gradient(60% 90% at 0% 50%,rgba(246,201,107,.13),transparent 70%)}
+  .peach{background:radial-gradient(70% 60% at 50% 100%,rgba(139,123,255,.18),transparent 70%)}
+  .intro{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}
+  .intro h2{font-size:clamp(30px,3.6vw,48px);line-height:1.08;margin:12px 0 18px}
+  .intro p{color:#cfcabf}
+  .intro.solo{grid-template-columns:1fr;max-width:760px}
+  .intro .sig{font-family:var(--serif);font-style:italic;font-size:24px;margin-top:18px;color:var(--gold)}
+
+  /* the model at the centre, with what it needs in orbit */
+  .orbit{position:relative;aspect-ratio:1;width:100%;max-width:440px;margin:0 auto}
+  .orbit .ring{position:absolute;inset:12%;border-radius:50%;border:1px solid var(--rule)}
+  .orbit .ring.two{inset:27%;border:1px dashed rgba(245,241,232,.22);animation:spin 70s linear infinite reverse}
+  .orbit .core{position:absolute;inset:37%;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 34% 30%,#fff7e0,var(--gold) 46%,#b47c26);box-shadow:0 0 60px 8px rgba(246,201,107,.4),0 0 150px 50px rgba(63,208,182,.2);color:#1c1406;font-family:var(--serif);font-style:italic;font-size:clamp(17px,2vw,23px)}
+  .orbit .spin{position:absolute;inset:12%;animation:spin 48s linear infinite}
+  .orbit .sat{position:absolute;translate:-50% -50%}
+  .orbit .sat span{display:block;padding:8px 15px;border-radius:99px;border:1px solid rgba(245,241,232,.28);background:var(--bg2);font-size:12px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;animation:spin 48s linear infinite reverse}
+  .orbit .s1{left:50%;top:0} .orbit .s2{left:100%;top:50%} .orbit .s3{left:50%;top:100%} .orbit .s4{left:0;top:50%}
+  @keyframes spin{to{rotate:360deg}}
+
+  /* glass surfaces with a light that follows the cursor (Spotlight Card, 21st.dev) */
+  .card,.proj,.prod,.clip,.console{position:relative;overflow:hidden;border:1px solid var(--rule);border-radius:18px;background:linear-gradient(165deg,rgba(255,255,255,.085),rgba(255,255,255,.02)),var(--bg2)}
+  .card::before,.proj::before,.prod::before,.clip::before,.console::before{content:"";position:absolute;inset:0;background:radial-gradient(380px circle at var(--mx,50%) var(--my,0%),rgba(63,208,182,.26),transparent 62%);opacity:0;transition:opacity .35s;pointer-events:none}
+  .card:hover::before,.proj:hover::before,.prod:hover::before,.clip:hover::before,.console:hover::before{opacity:1}
+  .card > *,.proj > *,.prod > *,.clip > *{position:relative}
+
+  /* three cards */
+  .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{padding:28px}
+  .card .n{font-family:var(--serif);font-size:44px;line-height:1;background:linear-gradient(120deg,var(--teal),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
+  .card h3{font-size:23px;margin:12px 0 8px}
+  .card p{color:var(--soft);font-size:15.5px}
+
+  /* pathways */
+  .ways{padding:13vh 0 6vh;text-align:center}
+  .ways h2{font-size:clamp(34px,4.6vw,62px);line-height:1.04;max-width:16ch;margin:12px auto 14px}
+  .ways > .wrap > p{max-width:50ch;margin:0 auto;color:var(--soft)}
+  .way{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding:8vh 0;text-align:left}
+  .way:nth-of-type(even) .art{order:2}
+  .way h3{font-size:clamp(28px,3.2vw,40px);line-height:1.08;margin:8px 0 12px}
+  .way p{color:var(--soft);max-width:42ch;margin-bottom:18px}
+  .way .time{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:20px}
+  /* what Friday logged at each stop */
+  .console{box-shadow:0 40px 90px -40px var(--tint),0 0 0 1px rgba(255,255,255,.03) inset}
+  .console::before{background:radial-gradient(380px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--tint) 30%,transparent),transparent 62%)}
+  .console .bar{position:relative;display:flex;align-items:center;gap:10px;padding:13px 18px;border-bottom:1px solid var(--rule);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+  .console .bar i{width:9px;height:9px;border-radius:50%;background:var(--tint);box-shadow:0 0 14px 2px var(--tint)}
+  .console .bar time{margin-left:auto;font-family:var(--mono);letter-spacing:.06em;color:var(--ink)}
+  .console ul{position:relative;list-style:none;padding:20px 22px 26px;font-family:var(--mono);font-size:14.5px;min-height:210px}
+  .console li{display:flex;gap:12px;padding:8px 0;color:#d8d3c8}
+  .console li b{color:var(--tint);font-weight:400;flex:none;width:1em;text-align:center}
+  .console .ghost{position:absolute;right:-6px;bottom:-34px;font-family:var(--serif);font-weight:700;font-size:clamp(90px,12vw,150px);line-height:1;color:var(--tint);opacity:.13;pointer-events:none}
+
+  /* latam: the cities as a constellation */
+  .sky{position:relative}
+  .sky::before{content:"";position:absolute;inset:-8%;border-radius:50%;background:radial-gradient(circle at 66% 78%,rgba(246,201,107,.2),transparent 50%),radial-gradient(circle at 36% 32%,rgba(63,208,182,.16),transparent 55%);-webkit-mask-image:radial-gradient(circle,#000 30%,transparent 68%);mask-image:radial-gradient(circle,#000 30%,transparent 68%);pointer-events:none}
+  .sky svg{position:relative;width:100%;max-width:520px;display:block;margin:0 auto;overflow:visible}
+  .sky .ln{stroke-width:1.6}
+  .sky .city circle{fill:var(--teal);filter:drop-shadow(0 0 6px var(--teal))}
+  .sky .city text{fill:#d8d3c8;font-family:var(--sans);font-size:12.5px;letter-spacing:.04em}
+  .sky .home circle{fill:var(--gold);filter:drop-shadow(0 0 10px var(--gold))}
+  .sky .home text{fill:var(--gold);font-weight:700}
+  .sky .pulse{fill:none;stroke:var(--gold);stroke-width:1;transform-box:fill-box;transform-origin:center;animation:ping 3s ease-out infinite}
+  @keyframes ping{from{transform:scale(.3);opacity:.9}to{transform:scale(1);opacity:0}}
+  .pts{list-style:none;margin:18px 0 0}
+  .pts li{padding:11px 0;border-top:1px solid var(--rule);color:#cfcabf}
+  .pts li b{color:var(--ink)}
+  .pts li:last-child{border-bottom:1px solid var(--rule)}
+  .places{margin-top:20px;font-family:var(--serif);font-style:italic;font-size:19px;color:var(--gold)}
+  .latam h2{font-size:clamp(30px,3.8vw,52px);line-height:1.06;margin:12px 0 16px}
+  .latam p{color:#cfcabf}
+
+  .shelf{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .proj{padding:24px 22px 26px;transition:border-color .25s}
+  /* transform only transitions on hover: a resting transition makes GSAP read a mid-flight value as the entrance's end state */
+  .proj:hover{transform:translateY(-4px);border-color:rgba(63,208,182,.55);transition:transform .25s, border-color .25s}
+  .proj h3{font-size:25px;line-height:1.08;margin:16px 0 8px}
+  .proj p{color:var(--soft);font-size:15.5px}
+  .state{display:inline-block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;border:1px solid rgba(245,241,232,.4);border-radius:99px;padding:4px 10px}
+  .state.now{background:var(--teal);color:#04130f;border-color:var(--teal);box-shadow:0 0 18px -2px var(--teal)}
+  .state.idea{border-style:dashed}
+  .next{max-width:56ch;margin:38px auto 0;text-align:center;font-family:var(--serif);font-style:italic;font-size:20px;line-height:1.4;color:#e4dfd3}
+
+  /* productos: los que ya existen, cada uno con su tarjeta grande */
+  .products{background:radial-gradient(70% 60% at 50% 0%,rgba(139,123,255,.16),transparent 70%);border-top:1px solid var(--rule)}
+  .products .head{text-align:center;margin-bottom:44px}
+  .products h2{font-size:clamp(36px,5vw,68px);line-height:1.02;margin:12px auto 12px;max-width:16ch}
+  .products .head p{max-width:54ch;margin:0 auto;color:var(--soft)}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  /* cada tarjeta ocupa 4 filas de la grilla (encabezado, frase, lista, botones) y las comparte con su
+     vecina vía subgrid: así la lista y los botones quedan a la misma altura aunque una frase sea más larga.
+     Una tarjeta nueva tiene que mantener esos 4 hijos, en ese orden */
+  .prod{padding:34px 32px 30px;display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:0}
+  /* la transición solo en hover, como en .proj: una transición en reposo hace que GSAP lea un valor a
+     mitad de camino como final de la entrada y las tarjetas quedan corridas, cada una distinto
+     (le pasaba a Capsule) */
+  .prod:hover{transform:translateY(-4px);border-color:rgba(63,208,182,.55);transition:transform .25s, border-color .25s}
+  .prod .top{display:flex;align-items:center;gap:16px}
+  .prod .mark{width:64px;height:64px;border-radius:16px;flex:none}
+  .prod h3{font-size:clamp(34px,3.6vw,46px);line-height:1;margin:0}
+  .prod .tag{font-size:19px;line-height:1.35;margin:22px 0 14px;color:var(--ink)}
+  .prod ul{list-style:none;margin:0 0 26px;padding:0;color:var(--soft);font-size:15.5px}
+  .prod li{padding:8px 0 8px 22px;border-top:1px solid var(--rule);position:relative}
+  .prod li::before{content:"";position:absolute;left:2px;top:15px;width:8px;height:8px;border-radius:50%;background:var(--teal)}
+  .prod.capsule li::before{background:#ef7959}
+  .prod.aatube li::before{background:#ff3b30}
+  .prod.aadisney li::before{background:#7fd8ff}
+  .prod .cta{align-self:end;display:flex;flex-wrap:wrap;gap:8px}
+  /* en el taller: un proyecto que todavía es demo, debajo de la grilla de productos que ya funcionan */
+  .lab-next{margin-top:48px;text-align:center}
+  .proj.wide{margin-top:14px;display:grid;grid-template-columns:auto 1fr auto;gap:26px;align-items:center;color:var(--ink);text-decoration:none;text-align:left}
+  .proj.wide h3{margin-top:12px}
+  .proj.wide p{max-width:68ch}
+  .glassmark{width:86px;height:86px;filter:drop-shadow(0 0 18px rgba(90,169,255,.35))}
+  .handmark{width:86px;height:86px;filter:drop-shadow(0 0 18px rgba(63,208,182,.35))}
+  .agentmark{width:86px;height:86px;filter:drop-shadow(0 0 18px rgba(246,201,107,.35))}
+
+  /* menciones: two rails of clippings drifting in opposite directions */
+  .press{padding:11vh 0 12vh;border-top:1px solid var(--rule);overflow:hidden;background:radial-gradient(60% 50% at 50% 0%,rgba(90,169,255,.12),transparent 70%)}
+  .press .head{text-align:center;margin-bottom:38px}
+  .press h2{font-size:clamp(34px,4.6vw,62px);line-height:1.04;max-width:17ch;margin:12px auto 12px}
+  .press .head p{max-width:52ch;margin:0 auto 22px;color:var(--soft)}
+  .rail{overflow:hidden;padding:8px 0 16px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+  .press .rail{position:relative;z-index:6}  /* la luna viajera (z 5) pasa por detrás de las cintas */
+  .rail + .rail{margin-top:6px}
+  .nsList{list-style:none;columns:2;gap:28px;font-size:15px;color:var(--soft)} .nsList li{break-inside:avoid;padding:6px 0} .nsList a{color:var(--ink)}
+  .track{display:flex;width:max-content;animation:drift 80s linear infinite}
+  .rail.rev .track{animation-direction:reverse}
+  .rail:hover .track,.rail:focus-within .track{animation-play-state:paused}
+  @keyframes drift{to{transform:translateX(-50%)}}
+  .clip{flex:none;width:310px;margin-right:18px;display:flex;flex-direction:column;padding:20px 20px 16px;color:var(--ink);text-decoration:none;transition:transform .25s, border-color .25s}
+  .clip:hover,.clip:focus-visible{transform:translateY(-4px);border-color:rgba(63,208,182,.55);outline:0}
+  .clip h3{font-size:22px;line-height:1.12;margin:10px 0 8px}
+  .clip p{color:var(--soft);font-size:15px}
+  .clip .src{margin-top:auto;padding-top:14px;display:flex;justify-content:space-between;gap:10px;font-family:var(--serif);font-style:italic;font-size:17px;color:var(--teal)}
+
+  /* faq + ask */
+  .ask{text-align:center}
+  .ask h2{font-size:clamp(34px,4.6vw,60px);line-height:1.05;margin:10px 0 26px}
+  .faq{max-width:760px;margin:0 auto;text-align:left;border-top:1px solid var(--rule)}
+  .faq details{border-bottom:1px solid var(--rule);padding:18px 4px}
+  .faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;font-family:var(--serif);font-size:22px}
+  .faq summary::after{content:"+";font-family:var(--sans);color:var(--teal);font-size:24px;line-height:1}
+  .faq details[open] summary::after{content:"–"}
+  .faq p{color:var(--soft);margin-top:10px;max-width:60ch}
+  .faq p a{color:var(--teal)}
+  .jar{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center;max-width:860px;margin:10vh auto 0;text-align:left}
+  .jar form{display:flex;border:1px solid rgba(245,241,232,.3);border-radius:99px;overflow:hidden;background:rgba(255,255,255,.05);margin-top:18px;max-width:440px}
+  .jar input{flex:1;border:0;background:transparent;color:var(--ink);padding:14px 20px;font-family:var(--sans);font-size:16px;outline:none;min-width:0}
+  .jar input::placeholder{color:var(--soft)}
+  .want{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .want label{cursor:pointer}
+  .want input{position:absolute;opacity:0;pointer-events:none}
+  .want span{display:inline-block;padding:7px 14px;border:1px solid rgba(245,241,232,.3);border-radius:99px;font-size:14px;color:var(--soft);transition:all .2s}
+  .want input:checked + span{border-color:var(--teal);color:var(--ink);background:rgba(63,208,182,.14)}
+  .want input:focus-visible + span{outline:2px solid var(--teal);outline-offset:2px}
+  .jar .want + form{margin-top:12px}
+  .jar textarea{display:block;width:100%;max-width:440px;margin-top:10px;padding:12px 18px;border:1px solid rgba(245,241,232,.3);border-radius:18px;background:rgba(255,255,255,.05);color:var(--ink);font-family:var(--sans);font-size:16px;resize:vertical;outline:none}
+  .jar textarea::placeholder{color:var(--soft)}
+  .jar textarea[hidden]{display:none}
+  .formMsg{min-height:1.4em;margin-top:10px;font-size:14px;color:var(--teal)}
+  .jar h3{font-size:36px;line-height:1.05}
+  /* en escritorio el frasco empieza vacío: la luna que baja por la página es la que entra */
+  @media (min-width:861px){ #jarMoon{opacity:0} }
+  .jarart{width:100%;max-width:280px;height:auto;margin:0 auto;display:block;filter:drop-shadow(0 18px 40px rgba(246,201,107,.18))}
+  /* where the moon lands */
+  .dock{position:relative;aspect-ratio:1;width:100%;max-width:250px;margin:0 auto;display:grid;place-items:center}
+  .dock span{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(246,201,107,.6);animation:ping 3.6s ease-out infinite}
+  .dock span:nth-child(2){animation-delay:1.2s} .dock span:nth-child(3){animation-delay:2.4s}
+  .dock::after{content:"";position:absolute;inset:22%;border-radius:50%;background:radial-gradient(circle,rgba(246,201,107,.4),transparent 70%)}
+  .dock svg{display:none;width:74px;height:74px;position:relative;z-index:1}
+
+  .end{text-align:center;padding:17vh 0 19vh;position:relative;overflow:hidden;border-top:1px solid var(--rule)}
+  .end h2{font-size:clamp(40px,6.4vw,90px);line-height:1;max-width:13ch;margin:0 auto 26px}
+  .end .aurora{opacity:.5}
+  footer{background:#030408;color:var(--ink);border-top:1px solid var(--rule);padding:26px 28px;display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;flex-wrap:wrap;gap:8px 24px}
+  /* the badge ships on black; lighten drops that black into the footer */
+  footer img{display:block;width:250px;height:58px;object-fit:cover;mix-blend-mode:lighten}
+  @media (max-width:860px){
+    .intro,.way,.jar{grid-template-columns:1fr;gap:30px}
+    .way:nth-of-type(even) .art{order:0}
+    .trio,.shelf,.duo{grid-template-columns:1fr}
+    .prod{padding:26px 22px 24px}
+    .proj.wide{grid-template-columns:1fr;gap:14px}
+    .clip{width:264px}
+    /* el menú tiene dos links (Proyectos, IA a medida): se mantienen visibles también en el celular */
+    header nav a{margin-left:0}
+    header nav a + a{margin-left:14px}
+    header .btn{padding:9px 14px;font-size:11px;margin-left:0}
+    #road,#traveller{display:none}
+    .dock svg{display:block}
+    .orbit{max-width:300px}
+    .aurora{filter:blur(60px)}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .track,.orbit .spin,.orbit .sat span,.orbit .ring.two,.dock span,.sky .pulse{animation:none}
+    .rail{overflow-x:auto}
+  }
+</style>
+</head>
+<body>
+
+<!-- shared engraving textures: every shaded area on the page is one of these line patterns -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <pattern id="h1" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="5" stroke="#22201c" stroke-width=".9"/></pattern>
+    <pattern id="h2" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(-52)"><line x1="0" y1="0" x2="0" y2="3.2" stroke="#22201c" stroke-width=".8"/></pattern>
+    <pattern id="h3" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(12)"><line x1="0" y1="0" x2="0" y2="7" stroke="#22201c" stroke-width=".7"/></pattern>
+    <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".8" fill="#22201c"/></pattern>
+    <pattern id="hw" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><line x1="0" y1="0" x2="0" y2="5" stroke="#fbf5ea" stroke-width=".8"/></pattern>
+    <g id="pine"><path d="M0-44 L11-22 H5 L15-6 H7 L19 14 H-19 L-7-6 H-15 L-5-22 H-11Z" fill="url(#h2)" stroke="#22201c" stroke-width="1.1" stroke-linejoin="round"/><line x1="0" y1="14" x2="0" y2="26" stroke="#22201c" stroke-width="2"/></g>
+    <g id="moon"><circle r="30" fill="#fbf5ea" stroke="#22201c" stroke-width="1.6"/><path d="M0-30a30 30 0 0 1 0 60a40 40 0 0 0 0-60z" fill="url(#h2)"/><circle cx="-11" cy="-8" r="5" fill="none" stroke="#22201c" stroke-width="1"/><circle cx="-4" cy="12" r="3.2" fill="none" stroke="#22201c" stroke-width="1"/><circle cx="-17" cy="8" r="2" fill="none" stroke="#22201c" stroke-width="1"/></g>
+  </defs>
+</svg>
+
+<svg id="road" aria-hidden="true"><path id="roadPath" d=""/></svg>
+<svg id="traveller" viewBox="-37 -37 74 74" aria-hidden="true"><use href="#moon"/></svg>
+
+<header>
+  <div class="logo"><svg width="26" height="26" viewBox="-37 -37 74 74"><use href="#moon"/></svg>Tiny Moon Labs</div>
+  <nav><a href="#productos">Proyectos</a><a href="a-medida.html">IA a medida</a></nav>
+</header>
+
+<section class="hero">
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <canvas class="stars" aria-hidden="true"></canvas>
+  <div class="paths" aria-hidden="true"></div>
+  <div class="wrap">
+    <h1>Productos para la era de los <em>modelos.</em></h1>
+    <p>Los LLM y los modelos de IA pasaron a ser el centro de la tecnología. En Tiny Moon Labs construimos productos pequeños y confiables alrededor de ellos.</p>
+    <a class="btn" href="#etapa">Leer la carta</a> &nbsp; <a class="btn ghost" href="#productos">Proyectos</a>
+  </div>
+</section>
+
+
+<section class="band" id="etapa">
+  <div class="wrap intro solo">
+    <div>
+      <h2>El centro de la tecnología se movió.</h2>
+      <p>Durante décadas un programa hizo exactamente lo que alguien le había escrito. Hoy en el centro hay un modelo de lenguaje que lee, razona y decide, y casi todo lo demás se está reordenando a su alrededor.</p>
+      <p style="margin-top:12px">Durante décadas el software fue algo que se compraba hecho. Eso se terminó. Hoy le pides a un modelo lo que necesitas y lo construye en el momento, a tu medida. El límite ya no es el código: es lo que te animes a imaginar.</p>
+      <div class="sig">— Tiny Moon Labs</div>
+    </div>
+  </div>
+</section>
+
+<section class="band products" id="productos">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Productos de Tiny Moon Labs</span>
+      <h2>Los primeros, ya funcionando.</h2>
+      <p>Friday, Capsule, AA Tube y AA Disney son los primeros productos de Tiny Moon Labs. Todos son de código abierto y se pueden usar hoy.</p>
+    </div>
+    <div class="duo">
+      <article class="prod friday">
+        <div class="top"><img class="mark" src="assets/friday-logo.png" alt="" width="64" height="64"><h3>Friday</h3></div>
+        <p class="tag">Un asistente personal que trabaja de día y de noche, sobre Claude Code, y te habla por Telegram.</p>
+        <ul>
+          <li>Tiene un reloj: resumen a las 8:30, correo cada hora, investigación de madrugada.</li>
+          <li>Tiene un cuaderno: cada error se vuelve una regla escrita que vuelve a leer al día siguiente.</li>
+          <li>Sabe callar: sin novedades no hay mensaje.</li>
+        </ul>
+        <div class="cta"><a class="btn" href="https://missingus3r.github.io/friday-showcase/" target="_blank" rel="noopener">Conocer a Friday</a><a class="btn ghost" href="https://github.com/missingus3r/friday-showcase" target="_blank" rel="noopener">Repositorio</a></div>
+      </article>
+      <article class="prod capsule">
+        <div class="top"><img class="mark" src="assets/capsule-mark.svg" alt="" width="64" height="64"><h3>Capsule</h3></div>
+        <p class="tag">Una red libre y descentralizada para mandar archivos y publicar sitios, sin cuenta y sin pedir permiso.</p>
+        <ul>
+          <li>Los archivos se cifran en tu navegador: el servidor que los guarda no puede leerlos.</li>
+          <li>Tu sitio tiene una dirección .capsule que nadie te vende ni te puede quitar.</li>
+          <li>Funciona sin Internet: en la misma red wifi, o en un archivo que llevas en un pendrive.</li>
+        </ul>
+        <div class="cta"><a class="btn" href="https://missingus3r.github.io/CAPSULE/" target="_blank" rel="noopener">Conocer Capsule</a><a class="btn ghost" href="https://github.com/missingus3r/CAPSULE" target="_blank" rel="noopener">Repositorio</a></div>
+      </article>
+      <article class="prod aatube">
+        <div class="top"><img class="mark" src="assets/aa-tube.svg" alt="" width="64" height="64"><h3>AA Tube</h3></div>
+        <p class="tag">YouTube en la pantalla de Android Auto, con tu cuenta, para ver videos con el auto estacionado.</p>
+        <ul>
+          <li>Tus suscripciones, tu historial y tu Premium, en la pantalla del auto.</li>
+          <li>Se controla tocando la pantalla, con la barra propia o con los botones del volante.</li>
+          <li>Al arrancar, Android Auto cierra la pantalla y el audio sigue sonando.</li>
+        </ul>
+        <div class="cta"><a class="btn" href="https://github.com/missingus3r/aa-tube" target="_blank" rel="noopener">Repositorio</a></div>
+      </article>
+      <article class="prod aadisney">
+        <div class="top"><img class="mark" src="assets/aa-disney.svg" alt="" width="64" height="64"><h3>AA Disney</h3></div>
+        <p class="tag">Disney+ en la pantalla de Android Auto, con tu cuenta, para ver películas y series con el auto estacionado.</p>
+        <ul>
+          <li>Tus perfiles y tu lista, con el video protegido reproduciéndose en el auto.</li>
+          <li>Barra de avance en la tarjeta de medios y control desde el volante.</li>
+          <li>Al arrancar, Android Auto cierra la pantalla y el audio sigue sonando.</li>
+        </ul>
+        <div class="cta"><a class="btn" href="https://github.com/missingus3r/aa-disney" target="_blank" rel="noopener">Repositorio</a></div>
+      </article>
+    </div>
+    <!-- servicio: sistemas de IA a medida para organizaciones y personas (página propia con formulario) -->
+    <div class="lab-next">
+      <span class="eyebrow">Y para tu organización</span>
+      <a class="proj wide" href="a-medida.html">
+        <svg class="agentmark" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#f6c96b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="9"/><circle cx="10" cy="14" r="5"/><circle cx="54" cy="14" r="5"/><circle cx="10" cy="50" r="5"/><circle cx="54" cy="50" r="5"/><path d="M14 17 L25 26 M50 17 L39 26 M14 47 L25 38 M50 47 L39 38"/></g></svg>
+        <div><span class="state now">Servicio · empresas, organismos y personas</span><h3>Sistemas de IA a medida</h3><p>Agentes que trabajan solos, modelos de IA corriendo en tus propios servidores (vLLM, Ollama, LM Studio), APIs de IA con FastAPI y asistentes que conocen tus documentos sin sacarlos de tu red. Para empresas públicas y privadas de Uruguay, y para personas.</p></div>
+        <span class="btn">Ver más</span>
+      </a>
+    </div>
+    <!-- en el taller: todavía no es un producto, por eso va aparte de la grilla de los que ya funcionan -->
+    <div class="lab-next">
+      <span class="eyebrow">Y en el taller</span>
+      <a class="proj wide" href="vidrio.html">
+        <svg class="glassmark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 17 L53 29 V50 L32 62 L11 50 V29 Z" fill="rgba(90,169,255,.12)" stroke="#5aa9ff" stroke-width="2" stroke-linejoin="round"/><path d="M11 29 L32 41 L53 29 M32 41 V62" fill="none" stroke="#5aa9ff" stroke-width="1.2" stroke-opacity=".6"/><circle cx="22" cy="43" r="2.6" fill="#3fd0b6"/><circle cx="42" cy="43" r="2.6" fill="#f6c96b"/><circle cx="32" cy="51" r="2.6" fill="#8b7bff"/><path d="M32 2 V31" stroke="#ff8a65" stroke-width="2.6" stroke-linecap="round"/><circle cx="32" cy="33" r="2.6" fill="#fff"/></svg>
+        <div><span class="state idea">Demo · posible proyecto futuro</span><h3>Archivo en vidrio</h3><p>Un experimento de hardware: grabar datos dentro de un cubo de vidrio con un láser y leerlos con una cámara, inspirado en Microsoft Project Silica. Todavía no es un producto: es una simulación 3D interactiva, con la máquina, sus piezas y precios en Uruguay y el armado paso a paso.</p></div>
+        <span class="btn ghost">Ver el proyecto</span>
+      </a>
+      <a class="proj wide" href="mano.html">
+        <svg class="handmark" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#3fd0b6" stroke-width="5" stroke-linecap="round"><path d="M22 40 V16"/><path d="M30 38 V11"/><path d="M38 38 V13"/><path d="M45 40 V19"/><path d="M18 44 L11 34"/></g><rect x="17" y="36" width="32" height="20" rx="8" fill="#3fd0b6"/><path d="M6 60 q6 -8 12 0 t12 0 t12 0 t12 0 t12 0" fill="none" stroke="#ffb347" stroke-width="2.5"/></svg>
+        <div><span class="state idea">Demo · posible proyecto futuro</span><h3>Mano biónica</h3><p>Una mano robótica de 17 articulaciones, con los servos adentro, que se mueve con las señales eléctricas de los músculos del antebrazo. Todavía no es un producto: es una simulación 3D con el brazo y sus músculos reales, la señal y el decodificador, piezas y precios en Uruguay y el armado paso a paso. También la puedes mover con tu propia mano, con la cámara web.</p></div>
+        <span class="btn ghost">Ver el proyecto</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="band butter latam" id="latam">
+  <div class="wrap intro">
+    <div class="sky"><svg viewBox="0 0 420 420" role="img" aria-label="Ciudades de Latinoamérica conectadas entre sí, con Montevideo destacada">
+      <defs><linearGradient id="skyg" gradientUnits="userSpaceOnUse" x1="40" y1="40" x2="380" y2="380"><stop offset="0" stop-color="#3fd0b6"/><stop offset="1" stop-color="#f6c96b"/></linearGradient></defs>
+      <g fill="none" stroke="url(#skyg)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity=".8">
+        <path class="ln" d="M63 61L201 143L185 235L220 354L288 360L300 362L354 299"/>
+        <path class="ln" d="M201 143L354 299"/><path class="ln" d="M185 235L293 309"/><path class="ln" d="M293 309L288 360"/><path class="ln" d="M293 309L354 299"/>
+      </g>
+      <g class="city"><circle cx="63" cy="61" r="4"/><text x="75" y="65">Ciudad de México</text></g>
+      <g class="city"><circle cx="201" cy="143" r="4"/><text x="213" y="140">Bogotá</text></g>
+      <g class="city"><circle cx="185" cy="235" r="4"/><text x="173" y="239" text-anchor="end">Lima</text></g>
+      <g class="city"><circle cx="354" cy="299" r="4"/><text x="364" y="284" text-anchor="end">São Paulo</text></g>
+      <g class="city"><circle cx="293" cy="309" r="4"/><text x="281" y="305" text-anchor="end">Asunción</text></g>
+      <g class="city"><circle cx="220" cy="354" r="4"/><text x="208" y="358" text-anchor="end">Santiago</text></g>
+      <g class="city"><circle cx="288" cy="360" r="4"/><text x="284" y="386" text-anchor="end">Buenos Aires</text></g>
+      <g class="city home"><circle class="pulse" cx="300" cy="362" r="26"/><circle cx="300" cy="362" r="6"/><text x="316" y="374">Montevideo</text></g>
+    </svg></div>
+    <div>
+      <span class="eyebrow">Desde el sur, para el sur</span>
+      <h2>Hecho en Latinoamérica, pensado para Latinoamérica.</h2>
+    </div>
+  </div>
+</section>
+
+<section class="press" id="menciones">
+  <div class="wrap head">
+    <h2>Otros también hablan del Lab.</h2>
+    <p id="mencionesIntro">Detén la cinta con el cursor y abre la que quieras.</p>
+    <a class="btn ghost" href="https://github.com/missingus3r/tml-the-hub" target="_blank" rel="noopener">Ver los repositorios</a>
+  </div>
+  <div class="rail"><div class="track" data-rail="0"></div></div>
+  <div class="rail rev"><div class="track" data-rail="1"></div></div>
+  <noscript><div class="wrap"><ul class="nsList"><li><a href="https://heyaican.com/en/projects/friday/">heyaican — Friday</a> — Ficha dedicada: arquitectura, commits, memoria y rutinas programadas.</li><li><a href="https://bitroot.org/guides/build-ai-agent-claude-code-no-code-setup/">Bitroot — Build Your Own AI Agent</a> — Usa Friday como ejemplo de agente construido sobre Claude Code.</li><li><a href="https://www.te9.dev/digest/last10-2026-08-15">te9.dev — Last 10 Analyzed</a> — Ficha propia del repo: qué es y para qué casos resulta útil.</li><li><a href="https://ainewssmoothie.com/a/personal-assistant-integration-combines-messaging-with-continuous-memo">AI News Smoothie</a> — Friday como fuente de una nota sobre asistentes con memoria continua.</li><li><a href="https://setka.ru/posts/01a00f7e-babe-76f3-94bd-776ce04ae19e">Setka / hh.ru</a> — Publicación en ruso sobre Telegram, memoria y tareas programadas.</li><li><a href="https://t.me/s/open_source_friend?before=5891">Telegram — Open Source</a> — Publicación completa sobre Friday, con enlace directo a GitHub.</li><li><a href="https://videohighlight.com/v/I41WFsHIlak">VideoHighlight — 35 Claude Code skills</a> — Friday aparece hacia el minuto 10:57 de la selección.</li><li><a href="https://github.com/26medias/awesome-ai-repos/blob/main/domains/productivity.md">26medias / awesome-ai-repos</a> — Incluido en Productivity, junto a otros proyectos de agentes.</li><li><a href="https://relatedrepos.com/gh/robonuggets/seedance-skill">RelatedRepos — seedance-skill</a> — Friday aparece como repositorio relacionado.</li><li><a href="https://relatedrepos.com/gh/robonuggets/marp-slides">RelatedRepos — marp-slides</a> — Friday entre las alternativas y repos relacionados.</li><li><a href="https://relatedrepos.com/gh/blurred-machine/public-apis">RelatedRepos — public-apis</a> — Friday como repositorio comparable.</li><li><a href="https://relatedrepos.com/gh/cindiekinzz-coder/NESTstack">RelatedRepos — NESTstack</a> — Friday dentro de las recomendaciones relacionadas.</li><li><a href="https://relatedrepos.com/gh/heyu-233/engineering-figure-agent">RelatedRepos — engineering-figure-agent</a> — Otra página del índice donde Friday aparece recomendado.</li><li><a href="https://x.com/DanKornas/status/2089484918602551423">X — Dan Kornas</a> — Publicación con la tarjeta directa del repositorio.</li><li><a href="https://x.com/DanKornas/status/2089485089788821932">X — Dan Kornas, continuación</a> — Segundo post del hilo, con enlace explícito a GitHub.</li><li><a href="https://github.com/cunningfolkmedia/claude-jarvis">cunningfolkmedia / claude-jarvis</a> — Fork público que conserva contenido y atribución del proyecto.</li><li><a href="https://github.com/LeiGagit/personal-secretary">LeiGagit / personal-secretary</a> — Su README reconoce a Friday como inspiración.</li><li><a href="https://github.com/vibewatch/vibewatch.github.io/blob/main/docs/twitter/ai-agent/2026-08-18.md">VibeWatch — AI Agent Digest</a> — Analiza su arquitectura, memoria persistente e integraciones.</li><li><a href="https://github.com/tom-doerr/repo_posts/blob/main/docs/_posts/2026-08-15-missingus3r-friday-showcase.md">tom-doerr / repo_posts</a> — Entrada dedicada: un asistente autoevolutivo hecho con Claude Code.</li><li><a href="https://github.com/Soham407/studio-kickstart">Soham407 / studio-kickstart</a> — Reutiliza parte de la documentación de Friday y enlaza el repo original.</li><li><a href="https://github.com/phantomts/personal-brain-mcp">phantomts / personal-brain-mcp</a> — Su README nombra a Friday en “Origin and credit”.</li><li><a href="https://fatihsoysal.com/blog/missingus3r-friday-showcase-claude-kodlu-yapay-zeka-asistani/">Fatih Soysal — Claude Kodlu Yapay Zeka Asistanı</a> — Artículo en turco dedicado a Friday, con enlace al repositorio.</li><li><a href="https://github.com/IManss-ai/StartupResearch/blob/master/outputs/2026-04-12-github-trending.md">IManss-ai / StartupResearch</a> — Registro de destacados de GitHub cuando Friday tenía 21 estrellas.</li><li><a href="https://github.com/Ouou-Aobai/ai-knowledge-base/blob/main/v1-skeleton/knowledge/enriched/github-2026-04-19-enriched.json">Ouou-Aobai / ai-knowledge-base</a> — La incorporó con descripción técnica y relevancia de 0,9.</li><li><a href="https://github.com/sirbrasscat/git-awesome/blob/master/content/videos/2026-04-19-35-claude-code-skills-on-github.md">git-awesome — 35 Claude Code skills</a> — Indexa Friday entre los repositorios mencionados en un video de Claude Code.</li><li><a href="https://github.com/nottobeaproblem/github-trend-monitor/blob/main/data/metrics/metrics_2026-04-13.csv">github-trend-monitor — métricas de GitHub</a> — Registro histórico de Friday con 34 estrellas en la categoría AI Agent.</li></ul></div></noscript>
+</section>
+
+<section class="band peach ask" id="ask">
+  <div class="wrap">
+    <h2>¿Tienes preguntas?</h2>
+    <div class="faq">
+      <details><summary>¿Qué es Tiny Moon Labs?</summary><p>Un laboratorio chico, en Montevideo, que construye productos de software y los publica abiertos para que cualquiera los use.</p></details>
+      <details><summary>¿Por qué ahora?</summary><p>Porque los modelos de lenguaje ya son capaces de sostener trabajo real, y casi todo lo que los rodea está todavía por construirse.</p></details>
+      <details><summary>¿Y si un modelo se equivoca?</summary><p>Se va a equivocar. Por eso diseñamos nuestros productos para que el error se vea, se corrija y no se repita.</p></details>
+      <details><summary>¿Puedo ver el código?</summary><p>Sí. Los repositorios de todos nuestros productos son públicos, <a href="https://github.com/missingus3r" target="_blank" rel="noopener">en GitHub</a>.</p></details>
+      <details><summary>¿Cuánto cuestan?</summary><p>Los productos son abiertos y se pueden usar libremente. Los sistemas de IA a medida se cotizan según el proyecto, y la primera charla es sin costo.</p></details>
+      <details><summary>¿Hacen sistemas de IA a medida para empresas?</summary><p>Sí. Diseñamos e implementamos agentes, modelos que corren en tus propios servidores, APIs de IA y asistentes con tus datos internos, para empresas públicas y privadas de Uruguay y para personas. <a href="a-medida.html">Ver cómo trabajamos</a>.</p></details>
+      <details><summary>¿Puedo proponer una idea o colaborar?</summary><p>Sí. Abre un issue o un pull request en el repositorio de cualquiera de los productos; leemos todo.</p></details>
+    </div>
+    <div class="jar" id="seat">
+      <svg class="jarart" viewBox="0 0 300 300" aria-hidden="true">
+        <path d="M92 96h116v16c22 12 34 34 34 60v70c0 16-12 28-28 28H86c-16 0-28-12-28-28v-70c0-26 12-48 34-60z" fill="#fffdf8" stroke="#22201c" stroke-width="1.6"/>
+        <path d="M58 200v42c0 16 12 28 28 28h128c16 0 28-12 28-28v-42z" fill="url(#h1)" opacity=".6"/>
+        <rect x="84" y="78" width="132" height="20" rx="4" fill="#f2c4b8"/>
+        <rect x="84" y="78" width="132" height="20" rx="4" fill="url(#h2)" stroke="#22201c" stroke-width="1.6"/>
+        <g transform="translate(150 178) scale(1.25)" id="jarMoon"><use href="#moon"/></g>
+        <g fill="#22201c"><circle cx="100" cy="150" r="1.6"/><circle cx="206" cy="140" r="1.3"/><circle cx="196" cy="226" r="1.6"/><circle cx="96" cy="222" r="1.2"/></g>
+      </svg>
+      <div><h3>Ten una luna pequeña para ti.</h3><p style="color:var(--soft);margin-top:10px">Déjanos tu correo si quieres enterarte cuando lancemos algo nuevo, si te gustaría ser parte del equipo o si quieres escribirnos.</p>
+        <div class="want" role="radiogroup" aria-label="Me interesa"><label><input type="radio" name="want" value="Enterarme de lo nuevo" checked><span>Enterarme de lo nuevo</span></label><label><input type="radio" name="want" value="Ser parte del equipo"><span>Ser parte del equipo</span></label><label><input type="radio" name="want" value="Mandar un mensaje"><span>Mandar un mensaje</span></label></div>
+        <form id="seatForm"><input type="email" name="email" placeholder="tu@correo.com" aria-label="Correo" required><button class="btn" type="submit" style="border-radius:0">Enviar</button></form>
+        <textarea id="seatMsgText" name="mensaje" rows="4" maxlength="2000" placeholder="Escribe tu mensaje" aria-label="Mensaje" hidden></textarea>
+        <p class="formMsg" id="seatMsg" aria-live="polite"></p></div>
+    </div>
+  </div>
+</section>
+
+<footer><span>Tiny Moon Labs — Montevideo, Uruguay</span><img src="LATAM%20e-acc.jfif" alt="Latam Accelerationism" width="250" height="58"><span id="footDate">octubre 2026</span></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/MotionPathPlugin.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/DrawSVGPlugin.min.js"></script>
+<script>
+(function(){
+  gsap.registerPlugin(ScrollTrigger, MotionPathPlugin, DrawSVGPlugin);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- flowing paths: the Background Paths field from 21st.dev, drawn with GSAP DrawSVG ---------- */
+  document.querySelectorAll('.paths').forEach(box => {
+    let h = '';
+    [1,-1].forEach(pos => {
+      h += '<svg viewBox="0 0 696 316" preserveAspectRatio="xMidYMid slice" fill="none">';
+      for(let i=0;i<36;i++){ const a = i*5*pos, b = i*6;
+        h += `<path d="M-${380-a} -${189+b}C-${380-a} -${189+b} -${312-a} ${216-b} ${152-a} ${343-b}C${616-a} ${470-b} ${684-a} ${875-b} ${684-a} ${875-b}" stroke-width="${(.5+i*.03).toFixed(2)}" stroke-opacity="${(.1+i*.03).toFixed(2)}"/>`; }
+      h += '</svg>';
+    });
+    box.innerHTML = h;
+    if(reduce) return;
+    // a long stroke travels down each curve and back; they only run while their band is on screen
+    const runs = [...box.querySelectorAll('path')].map((p,i) => gsap.fromTo(p, {drawSVG:'0% 45%'}, {drawSVG:'55% 100%', duration:20 + i*7%10, ease:'none', repeat:-1, yoyo:true, paused:true}).progress(i*37%100/100));
+    ScrollTrigger.create({trigger:box, start:'top bottom', end:'bottom top', onToggle:st => runs.forEach(r => st.isActive ? r.play() : r.pause())});
+  });
+
+  /* ---------- night sky: twinkling stars and the odd shooting star ---------- */
+  const cv = document.querySelector('.stars'), cx = cv.getContext('2d');
+  let stars = [], W = 0, H = 0, shot = null, nextShot = 2.5, skyOn = true;
+  function sizeSky(){
+    const dpr = Math.min(devicePixelRatio || 1, 2);
+    W = cv.clientWidth; H = cv.clientHeight; cv.width = W*dpr; cv.height = H*dpr; cx.setTransform(dpr,0,0,dpr,0,0);
+    stars = Array.from({length:Math.round(W*H/4800)}, () => ({x:Math.random()*W, y:Math.random()*H, r:Math.random()*1.25 + .25, p:Math.random()*6.28, s:.4 + Math.random()*1.5}));
+    drawSky(0);
+  }
+  function drawSky(t){
+    cx.clearRect(0,0,W,H); cx.fillStyle = '#f5f1e8';
+    for(const s of stars){ cx.globalAlpha = reduce ? .7 : .25 + .75*Math.abs(Math.sin(s.p + t*s.s)); cx.beginPath(); cx.arc(s.x, s.y, s.r, 0, 6.28); cx.fill(); }
+    if(reduce) return;
+    if(!shot && t > nextShot) shot = {x:W*(.35 + Math.random()*.6), y:H*Math.random()*.3, life:0};
+    if(shot){
+      shot.life += .022; shot.x -= 11; shot.y += 5.2;
+      const g = cx.createLinearGradient(shot.x, shot.y, shot.x + 150, shot.y - 71);
+      g.addColorStop(0, 'rgba(255,248,224,1)'); g.addColorStop(1, 'rgba(255,248,224,0)');
+      cx.globalAlpha = Math.sin(Math.min(shot.life,1)*3.14); cx.strokeStyle = g; cx.lineWidth = 1.6; cx.lineCap = 'round';
+      cx.beginPath(); cx.moveTo(shot.x, shot.y); cx.lineTo(shot.x + 150, shot.y - 71); cx.stroke();
+      if(shot.life >= 1){ shot = null; nextShot = t + 3 + Math.random()*5; }
+    }
+  }
+  sizeSky();
+  if(!reduce){
+    gsap.ticker.add(t => { if(skyOn) drawSky(t); });
+    ScrollTrigger.create({trigger:'.hero', start:'top bottom', end:'bottom top', onToggle:st => skyOn = st.isActive});
+    // the three lights drift slowly and sink a little as you scroll away
+    gsap.utils.toArray('.aurora i').forEach((b,i) => gsap.to(b, {x:i%2 ? -90 : 90, y:i%3 ? 60 : -50, scale:1.2, duration:10 + i*3, ease:'sine.inOut', repeat:-1, yoyo:true}));
+    gsap.to('.hero .aurora', {yPercent:18, ease:'none', scrollTrigger:{trigger:'.hero', start:'top top', end:'bottom top', scrub:true}});
+  }
+
+  // the light inside each glass surface follows the cursor
+  const glow = el => el.addEventListener('pointermove', e => {
+    const r = el.getBoundingClientRect(); el.style.setProperty('--mx', (e.clientX - r.left) + 'px'); el.style.setProperty('--my', (e.clientY - r.top) + 'px');
+  });
+  document.querySelectorAll('.card,.proj,.prod,.clip,.console').forEach(glow);
+
+  /* ---------- menciones: se leen de menciones.json, que es la única fuente ----------
+     Para sumar una mención alcanza con agregar un objeto al JSON:
+     {titulo, etiqueta, resumen, url, fecha?: "AAAA-MM-DD", descripcion?, extra?}.
+     Se reparten alternadas entre las dos cintas, en el orden del archivo. */
+  const MESES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+  const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const host = u => { try { return new URL(u).hostname.replace(/^www\./,''); } catch(e){ return ''; } };
+  const fecha = f => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(f || ''); return m ? `${+m[3]} ${MESES[+m[2]-1]} ${m[1]}` : ''; };
+  fetch('menciones.json', {cache:'no-cache'}).then(r => { if(!r.ok) throw new Error(r.status); return r.json(); }).then(list => {
+    list = list.filter(m => m && m.url && m.titulo);
+    const tracks = document.querySelectorAll('#menciones .track');
+    list.forEach((m, i) => {
+      const tag = [m.etiqueta, fecha(m.fecha)].filter(Boolean).join(' · ');
+      tracks[i % 2].insertAdjacentHTML('beforeend',
+        `<a class="clip" href="${esc(m.url)}" target="_blank" rel="noopener"><span class="eyebrow">${esc(tag)}</span><h3>${esc(m.titulo)}</h3><p>${esc(m.resumen || m.descripcion)}</p><span class="src"><span>${esc(host(m.url))}</span><span aria-hidden="true">↗</span></span></a>`);
+    });
+    document.getElementById('mencionesIntro').textContent = `Detén la cinta con el cursor y abre la que quieras.`;
+    tracks.forEach(t => {
+      t.querySelectorAll('.clip').forEach(glow);
+      // each rail holds its clippings twice, so the -50% drift loops without a seam
+      if(!reduce) [...t.children].forEach(c => { const k = c.cloneNode(true); k.setAttribute('aria-hidden','true'); k.tabIndex = -1; glow(k); t.appendChild(k); });
+    });
+    // las cintas cambian la altura de la página: la ruta de la luna se vuelve a trazar
+    buildRoad(); ScrollTrigger.refresh();
+  }).catch(() => { document.querySelectorAll('#menciones .rail').forEach(r => r.remove()); });
+
+  /* ---------- the road: a dotted path through the page's own landmarks ---------- */
+  const road = document.getElementById('road'), pathEl = document.getElementById('roadPath'), trav = document.getElementById('traveller');
+  let tween, drawTween;
+  function buildRoad(){
+    if(innerWidth <= 860) return;
+    // la capa de la ruta también ocupa alto: se achica antes de medir, si no la página nunca se encoge
+    road.setAttribute('height', 0);
+    const H = document.documentElement.scrollHeight, W = document.documentElement.clientWidth;
+    road.setAttribute('width', W); road.setAttribute('height', H); road.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    const top = el => el.getBoundingClientRect().top + scrollY, mid = el => top(el) + el.offsetHeight/2;
+    const pts = [[W*.80, 150]];
+    pts.push([W*.06, mid(document.querySelector('.intro'))]);
+    pts.push([W*.95, mid(document.querySelector('.duo'))]);
+    document.querySelectorAll('.way').forEach((w,i) => pts.push([i%2 ? W*.05 : W*.95, mid(w)]));
+    pts.push([W*.95, mid(document.querySelector('.latam'))]);
+    pts.push([W*.93, top(document.querySelector('.press')) + 120]);
+    pts.push([W*.07, mid(document.querySelector('.faq'))]);
+    const jm = document.getElementById('jarMoon').getBoundingClientRect();
+    pts.push([jm.left + jm.width/2, jm.top + scrollY + jm.height/2]);
+    let d = `M${pts[0][0]} ${pts[0][1]}`;
+    for(let i=1;i<pts.length;i++){ const [x0,y0] = pts[i-1], [x1,y1] = pts[i], my = (y0+y1)/2; d += ` C${x0} ${my} ${x1} ${my} ${x1} ${y1}`; }
+    pathEl.setAttribute('d', d);
+    // al rehacer la ruta se matan los dos tweens anteriores (antes la línea punteada se acumulaba)
+    [tween, drawTween].forEach(t => { if(t){ t.scrollTrigger && t.scrollTrigger.kill(); t.kill(); } });
+    gsap.set(trav, {xPercent:-50, yPercent:-50});
+    tween = gsap.to(trav, {ease:'none', motionPath:{path:pathEl, align:pathEl, alignOrigin:[.5,.5]},
+      rotation:reduce ? 0 : 300,
+      scrollTrigger:{trigger:document.body, start:'top top', end:'bottom bottom', scrub:1.2}});
+    // the dotted line is drawn ahead of the moon as you go
+    drawTween = gsap.fromTo(pathEl, {strokeDasharray:'2 9', strokeDashoffset:0, clipPath:'inset(0 0 100% 0)'}, {clipPath:'inset(0 0 0% 0)', ease:'none',
+      scrollTrigger:{trigger:document.body, start:'top top', end:'bottom bottom', scrub:.6}});
+  }
+  addEventListener('load', () => { buildRoad(); ScrollTrigger.refresh(); });
+  /* NOTA: la ruta de la luna se mide contra la página, y su punto final es el jarrón (#jarMoon).
+     Si la página cambia de alto después de trazarla (tarjetas nuevas en Productos, una pregunta
+     abierta, el textarea del formulario, fuentes que cargan tarde, las cintas de menciones), la luna
+     termina arriba del jarrón. Por eso se vuelve a trazar sola cada vez que cambia el alto: al
+     sumar secciones o tarjetas no hace falta tocar nada acá; solo agregar un punto en buildRoad()
+     si la sección nueva tiene que ser una parada del camino. Para probarlo: bajar hasta el final y
+     ver que la luna entra al jarrón, también con alguna pregunta abierta. */
+  let lastH = 0, ht;
+  new ResizeObserver(([e]) => {
+    // el alto del contenido de body, no scrollHeight: ese incluye la capa de la ruta
+    const h = e.contentRect.height;
+    if(Math.abs(h - lastH) < 2) return;
+    lastH = h;
+    clearTimeout(ht); ht = setTimeout(() => { buildRoad(); ScrollTrigger.refresh(); }, 150);
+  }).observe(document.body);
+  let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { sizeSky(); buildRoad(); ScrollTrigger.refresh(); }, 250); });
+
+  /* ---------- entrances ---------- */
+  gsap.from('.hero .wrap > *', {y:30, opacity:0, filter:'blur(10px)', duration:1.1, ease:'power3.out', stagger:.11, delay:.15});
+  gsap.from('.intro > div:first-child > *', {y:22, opacity:0, stagger:.09, duration:.8, ease:'power3.out', scrollTrigger:{trigger:'#etapa', start:'top 72%'}});
+
+  gsap.utils.toArray('.way').forEach((w,i) => {
+    const art = w.querySelector('.art'), copy = w.querySelector(':scope > div:last-child');
+    gsap.from(art, {x:i%2 ? 60 : -60, opacity:0, duration:1.1, ease:'power3.out', scrollTrigger:{trigger:w, start:'top 76%'}});
+    gsap.from(copy.children, {y:24, opacity:0, stagger:.08, duration:.8, ease:'power3.out', scrollTrigger:{trigger:w, start:'top 72%'}});
+    // the log lines arrive one by one, as they were written
+    gsap.from(art.querySelectorAll('li'), {x:-14, opacity:0, stagger:.22, duration:.5, delay:.3, ease:'power2.out', scrollTrigger:{trigger:w, start:'top 70%'}});
+  });
+
+  gsap.from('.latam .intro > div:last-child > *', {y:22, opacity:0, stagger:.08, duration:.8, ease:'power3.out', scrollTrigger:{trigger:'.latam', start:'top 72%'}});
+  gsap.from('.sky .ln', {drawSVG:'0%', duration:1.4, ease:'power2.inOut', stagger:.18, scrollTrigger:{trigger:'.sky', start:'top 76%'}});
+  gsap.from('.sky .city', {opacity:0, stagger:.1, duration:.6, scrollTrigger:{trigger:'.sky', start:'top 76%'}});
+  gsap.from('.prod', {y:46, opacity:0, stagger:.14, duration:.9, ease:'power3.out', scrollTrigger:{trigger:'.duo', start:'top 82%'}});
+  gsap.from('.lab-next > *', {y:36, opacity:0, stagger:.12, duration:.9, ease:'power3.out', scrollTrigger:{trigger:'.lab-next', start:'top 88%'}});
+  gsap.from('.press .head > *', {y:22, opacity:0, stagger:.09, duration:.8, ease:'power3.out', scrollTrigger:{trigger:'.press', start:'top 75%'}});
+  gsap.from('.rail', {y:30, opacity:0, stagger:.15, duration:.9, ease:'power3.out', scrollTrigger:{trigger:'.rail', start:'top 88%'}});
+  gsap.from('.faq details', {y:16, opacity:0, stagger:.08, duration:.6, scrollTrigger:{trigger:'.faq', start:'top 84%'}});
+})();
+  // la fecha del pie es la del día en que se abre la página
+  { const f = new Intl.DateTimeFormat('es-UY', {month:'long', year:'numeric'}).format(new Date()).replace(' de ', ' ');
+    document.getElementById('footDate').textContent = f; }
+  // lista de espera: cada envío cae en el Google Form del Lab (y de ahí en su planilla)
+  { const FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSdAHzTHNsfsTEs2MYzTfV7xwTjO1bqUW1qXu1KXGQgKANvmlg/formResponse';
+    const f = document.getElementById('seatForm'), msg = document.getElementById('seatMsg'), txt = document.getElementById('seatMsgText');
+    // la caja de texto aparece solo con "Mandar un mensaje", y ahí es obligatoria
+    document.querySelectorAll('.want input').forEach(r => r.addEventListener('change', () => {
+      const on = document.querySelector('.want input:checked').value === 'Mandar un mensaje';
+      txt.hidden = !on; txt.required = on; if(on) txt.focus();
+    }));
+    f.addEventListener('submit', async e => {
+      e.preventDefault();
+      const btn = f.querySelector('button'), want = document.querySelector('.want input:checked').value;
+      if(want === 'Mandar un mensaje' && !txt.value.trim()){ txt.focus(); msg.textContent = 'Escribe tu mensaje antes de enviar.'; return; }
+      const body = new URLSearchParams({'entry.1701874570': f.email.value.trim(), 'entry.1272516684': want});
+      if(want === 'Mandar un mensaje') body.set('entry.117766545', txt.value.trim());
+      btn.disabled = true; btn.textContent = 'Enviando…';
+      try {
+        await fetch(FORM, {method:'POST', mode:'no-cors', body});
+        btn.textContent = want === 'Mandar un mensaje' ? 'Enviado' : 'Anotado'; f.email.value = ''; txt.value = '';
+        msg.textContent = want === 'Mandar un mensaje' ? 'Gracias. Leemos tu mensaje y te respondemos.' : want === 'Ser parte del equipo' ? 'Gracias. Te escribimos pronto.' : 'Gracias. Te avisamos cuando haya algo nuevo.';
+      } catch {
+        btn.disabled = false; btn.textContent = 'Enviar';
+        msg.textContent = 'No se pudo enviar. Prueba de nuevo en un momento.';
+      }
+    });
+  }
+</script>
+</body>
+</html>

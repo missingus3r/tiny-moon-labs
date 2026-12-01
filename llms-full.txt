@@ -1,0 +1,176 @@
+# Tiny Moon Labs
+
+> Tiny Moon Labs (TML) es un laboratorio chico de Montevideo, Uruguay, que construye productos de software abiertos para la era de los modelos de IA. También implementa sistemas de IA a medida para empresas públicas y privadas de Uruguay y para personas (https://tinymoonlabs.com/a-medida.html). Sus primeros productos son Friday, un asistente personal autónomo sobre Claude Code; Capsule, una red libre y descentralizada para compartir archivos y publicar sitios; y AA Tube y AA Disney, que llevan YouTube y Disney+ a la pantalla de Android Auto para usar con el auto estacionado. Todo el código es público en GitHub.
+
+Sitio: https://tinymoonlabs.com — también en https://tml.uy y https://tml.com.uy (redirigen al sitio principal). Idioma del sitio: español.
+
+## Productos
+
+- [Friday](https://missingus3r.github.io/friday-showcase/): asistente personal que trabaja de día y de noche sobre Claude Code y conversa por Telegram; tareas programadas, memoria persistente y un cuaderno de reglas que aprende de cada error. Código: https://github.com/missingus3r/friday-showcase
+- [Capsule](https://missingus3r.github.io/CAPSULE/): red libre y descentralizada para mandar archivos y publicar sitios con dirección .capsule, sin cuenta ni identidad; cifrado en el navegador, funciona sin Internet (en la misma wifi o en un archivo en un pendrive). Código: https://github.com/missingus3r/CAPSULE
+- [AA Tube](https://github.com/missingus3r/aa-tube): app para Android que muestra YouTube en la pantalla de Android Auto, con la cuenta del usuario, para usar con el auto estacionado; al moverse el auto, Android Auto cierra la pantalla y el audio sigue. Código: https://github.com/missingus3r/aa-tube
+- [AA Disney](https://github.com/missingus3r/aa-disney): app para Android que muestra Disney+ en la pantalla de Android Auto, con la cuenta del usuario y el video protegido con DRM, para usar con el auto estacionado. Código: https://github.com/missingus3r/aa-disney
+
+## Servicios: sistemas de IA a medida (Uruguay)
+
+- [Sistemas de IA a medida](https://tinymoonlabs.com/a-medida.html): Tiny Moon Labs diseña e implementa sistemas de inteligencia artificial a medida para empresas públicas y privadas de Uruguay (organismos, entes, empresas públicas, pymes y grandes empresas) y para personas y profesionales. Primera charla sin costo; formulario de contacto en la página.
+  - Agentes y harnesses de IA: asistentes que trabajan solos, con memoria, tareas programadas, herramientas, registro de lo que hacen y aprobación humana para lo delicado (el ejemplo propio es Friday).
+  - Modelos de lenguaje en servidores propios (on-premise o nube elegida) con vLLM, Ollama o LM Studio: los datos no salen de la red de la organización y el costo es fijo.
+  - Endpoints y APIs de IA con FastAPI y uvicorn, compatibles con el formato de OpenAI, con autenticación por llave y registro de uso.
+  - IA con datos internos (RAG): búsqueda y respuestas sobre documentos, normativa, expedientes, planillas y sistemas internos, con permisos por área, citando la fuente y con los datos en Uruguay.
+  - Para quién: sector público uruguayo (atención a la ciudadanía, búsqueda en normativa y expedientes), empresas privadas (soporte, ventas, tareas administrativas, asistentes internos) y personas (asistente personal, archivo y correo ordenados por IA, modelos en la propia computadora).
+
+## En el taller (demos, no son productos)
+
+- [Archivo en vidrio](https://tinymoonlabs.com/vidrio.html): demo y posible proyecto futuro. Simulación 3D interactiva de una máquina DIY que graba datos dentro de vidrio con un láser y los lee con una cámara, inspirada en Microsoft Project Silica. Demo: https://tinymoonlabs.com/grabador-5d/ · Código (MIT): https://github.com/missingus3r/archivo-en-vidrio
+- [Mano biónica](https://tinymoonlabs.com/mano.html): demo y posible proyecto futuro. Simulación 3D de una mano robótica de 17 grados de libertad controlada con la electromiografía del antebrazo; también se mueve con la propia mano por cámara web o Leap Motion. Demo: https://tinymoonlabs.com/mano-bionica/ · Código (MIT): https://github.com/missingus3r/mano-bionica
+
+## Repositorios
+
+- [tml-the-hub](https://github.com/missingus3r/tml-the-hub): índice de todos los productos del Lab, con cada uno como submódulo de git.
+- [archivo-en-vidrio](https://github.com/missingus3r/archivo-en-vidrio): código de la demo "Archivo en vidrio" (en el taller, no es un producto).
+- [mano-bionica](https://github.com/missingus3r/mano-bionica): código de la demo "Mano biónica" (en el taller, no es un producto).
+- [tiny-moon-labs](https://github.com/missingus3r/tiny-moon-labs): código de este sitio.
+
+## Más
+
+- [llms-full.txt](https://tinymoonlabs.com/llms-full.txt): versión extendida con el contenido completo del sitio, preguntas frecuentes y menciones.
+
+---
+
+# Contenido completo
+
+## Qué hacemos
+
+Los LLM y los modelos de IA pasaron a ser el centro de la tecnología. En Tiny Moon Labs construimos productos pequeños y confiables alrededor de ellos.
+
+Durante décadas un programa hizo exactamente lo que alguien le había escrito. Hoy en el centro hay un modelo de lenguaje que lee, razona y decide, y casi todo lo demás se está reordenando a su alrededor.
+
+Durante décadas el software fue algo que se compraba hecho. Eso se terminó. Hoy le pides a un modelo lo que necesitas y lo construye en el momento, a tu medida. El límite ya no es el código: es lo que te animes a imaginar.
+
+## Friday
+
+Un asistente personal que trabaja de día y de noche, sobre Claude Code, y te habla por Telegram.
+
+- Tiene un reloj: resumen a las 8:30, correo cada hora, investigación de madrugada.
+- Tiene un cuaderno: cada error se vuelve una regla escrita que vuelve a leer al día siguiente.
+- Sabe callar: sin novedades no hay mensaje.
+
+Sitio: https://missingus3r.github.io/friday-showcase/ · Código: https://github.com/missingus3r/friday-showcase
+
+## Capsule
+
+Una red libre y descentralizada para mandar archivos y publicar sitios, sin cuenta y sin pedir permiso.
+
+- Los archivos se cifran en el navegador: el servidor que los guarda no puede leerlos.
+- Cada sitio tiene una dirección .capsule que nadie vende ni puede quitar: la dirección es la clave.
+- Funciona sin Internet: en la misma red wifi, o en un archivo que se lleva en un pendrive.
+
+Sitio: https://missingus3r.github.io/CAPSULE/ · Código: https://github.com/missingus3r/CAPSULE
+
+## AA Tube
+
+YouTube en la pantalla de Android Auto, con tu cuenta, para ver videos con el auto estacionado.
+
+- Tus suscripciones, tu historial y tu Premium, en la pantalla del auto.
+- Se controla tocando la pantalla, con la barra propia o con los botones del volante.
+- Al arrancar, Android Auto cierra la pantalla y el audio sigue sonando.
+
+Código: https://github.com/missingus3r/aa-tube
+
+## AA Disney
+
+Disney+ en la pantalla de Android Auto, con tu cuenta, para ver películas y series con el auto estacionado.
+
+- Tus perfiles y tu lista, con el video protegido reproduciéndose en el auto.
+- Barra de avance en la tarjeta de medios y control desde el volante.
+- Al arrancar, Android Auto cierra la pantalla y el audio sigue sonando.
+
+Código: https://github.com/missingus3r/aa-disney
+
+## Archivo en vidrio (demo · posible proyecto futuro)
+
+Un experimento de hardware del taller: grabar datos dentro de un bloque de vidrio con un láser y leerlos con una cámara. Por ahora es una simulación interactiva, no un producto: no hay máquina construida, nada está a la venta y los precios son un relevamiento de octubre de 2026 en Uruguay.
+
+- Por qué: los medios digitales (discos, cintas, memorias flash) se degradan y obligan a migrar los datos cada pocos años; el vidrio grabado no necesita energía para conservarse y dura miles de años según ensayos de envejecimiento acelerado.
+- Cómo funciona: un pulso de femtosegundos enfocado dentro del vidrio solo lo modifica en el foco (absorción no lineal). Las nanorrejillas birrefringentes que se forman guardan datos en 5 dimensiones: posición X, Y, Z, orientación del eje lento y retardancia. Se leen con microscopía de polarización: luz circular y un analizador que gira, con 4 fotos por zona.
+- Inspiración: Microsoft Project Silica (SOSP 2023, ACM Transactions on Storage 2025, Nature 2026) y el almacenamiento 5D de la Universidad de Southampton (2016). Tiny Moon Labs no tiene relación con ninguno de los dos.
+- La demo: máquina de tres ejes en 3D con dos diseños. El 5D real, con láser de femtosegundos, cuesta ≈ US$ 52.000, casi todo el láser usado. El 3D económico, con láser de fibra de nanosegundos y codificación de 1 a 3 bits por celda, cuesta ≈ US$ 2.300. Incluye grabación y lectura simuladas, lista de partes con precios en Uruguay y el armado y la calibración paso a paso.
+
+Página: https://tinymoonlabs.com/vidrio.html · Demo: https://tinymoonlabs.com/grabador-5d/ · Código: https://github.com/missingus3r/archivo-en-vidrio
+
+## Mano biónica (demo · posible proyecto futuro)
+
+Un experimento de hardware del taller: una mano robótica casera que se mueve con las señales eléctricas de los músculos del antebrazo de una persona. Por ahora es una simulación interactiva, no un producto ni un dispositivo médico: no hay mano construida, nada está a la venta, la señal muscular es simulada y los precios son un relevamiento de octubre de 2026 en Uruguay.
+
+- La mano: 17 grados de libertad (pulgar 4, cada dedo 3 con la articulación de la punta acoplada, muñeca 1). Acrílico negro de 3 mm cortado con láser, 16 micro servos Feetech SCS0009 adentro (2 por dedo en diferencial en la palma, 1 dentro de cada falange proximal, 3 en el pulgar) y un SCS15 de doble eje en la muñeca, con bielas de acero; la punta del dedo sigue a la falange media con una biela en S cruzada.
+- La señal: electromiografía de superficie con 8 pares de electrodos alrededor del antebrazo. Un ESP32 filtra (20–450 Hz y notch de 50 Hz), corta ventanas de 150 ms cada 25 ms, calcula MAV, WL, ZC y SSC por canal y reconoce 10 gestos con LDA (o estima cada dedo con regresión). Un filtro antivibración deja la mano quieta cuando la persona está quieta.
+- La demo: la mano y el brazo de una persona en 3D, con los músculos y huesos reales del antebrazo (BodyParts3D, CC BY 4.0) que se iluminan al activarse; osciloscopio, calibración con matriz de confusión, control de cada dedo por separado, lista de partes con precios en Uruguay (≈ US$ 790 a US$ 1.280) y 20 pasos de armado y calibración. Se puede controlar con la propia mano por cámara web (MediaPipe, en el navegador) o con un Leap Motion.
+- Inspiración: Hiwonder uHand, AmazingHand de Pollen Robotics, ORCA Hand de ETH Zürich y las manos diestras de AgiBot, Sharpa, Xynova y DexRobot. La página muestra además una lámina de Huiwei Technology (HWR-1) con las cuatro transmisiones posibles para un dedo: tendones, bielas, engranajes y tornillo de rodillos; la demo usa bielas y tiene un selector para cambiar la mano en vivo por cualquiera de las otras tres, con su lista de partes, sus precios y su comportamiento (retraso de los tendones, juego de los engranajes, velocidad máxima del husillo). Tiny Moon Labs no tiene relación con ninguna.
+
+Página: https://tinymoonlabs.com/mano.html · Demo: https://tinymoonlabs.com/mano-bionica/ · Código: https://github.com/missingus3r/mano-bionica
+
+## Hecho en Latinoamérica
+
+Tiny Moon Labs trabaja desde Montevideo, Uruguay, pensando en Latinoamérica.
+
+## Preguntas frecuentes
+
+### ¿Qué es Tiny Moon Labs?
+
+Un laboratorio chico, en Montevideo, que construye productos de software y los publica abiertos para que cualquiera los use.
+
+### ¿Por qué ahora?
+
+Porque los modelos de lenguaje ya son capaces de sostener trabajo real, y casi todo lo que los rodea está todavía por construirse.
+
+### ¿Y si un modelo se equivoca?
+
+Se va a equivocar. Por eso diseñamos nuestros productos para que el error se vea, se corrija y no se repita.
+
+### ¿Puedo ver el código?
+
+Sí. Los repositorios de todos nuestros productos son públicos, en GitHub .
+
+### ¿Cuánto cuestan?
+
+Por ahora no vendemos nada. Los productos son abiertos y se pueden usar libremente.
+
+### ¿Puedo proponer una idea o colaborar?
+
+Sí. Abre un issue o un pull request en el repositorio de cualquiera de los productos; leemos todo.
+
+## Menciones externas
+
+Páginas de terceros que analizan, citan o continúan los proyectos del Lab:
+
+- [heyaican — Friday](https://heyaican.com/en/projects/friday/) (Artículo · análisis): Ficha dedicada: arquitectura, commits, memoria y rutinas programadas.
+- [Bitroot — Build Your Own AI Agent](https://bitroot.org/guides/build-ai-agent-claude-code-no-code-setup/) (Guía): Usa Friday como ejemplo de agente construido sobre Claude Code.
+- [te9.dev — Last 10 Analyzed](https://www.te9.dev/digest/last10-2026-08-15) (Curación · análisis): Ficha propia del repo: qué es y para qué casos resulta útil.
+- [AI News Smoothie](https://ainewssmoothie.com/a/personal-assistant-integration-combines-messaging-with-continuous-memo) (Agregador · editorial): Friday como fuente de una nota sobre asistentes con memoria continua.
+- [Setka / hh.ru](https://setka.ru/posts/01a00f7e-babe-76f3-94bd-776ce04ae19e) (Red social tecnológica): Publicación en ruso sobre Telegram, memoria y tareas programadas.
+- [Telegram — Open Source](https://t.me/s/open_source_friend?before=5891) (Canal de open source): Publicación completa sobre Friday, con enlace directo a GitHub.
+- [VideoHighlight — 35 Claude Code skills](https://videohighlight.com/v/I41WFsHIlak) (Video · índice): Friday aparece hacia el minuto 10:57 de la selección.
+- [26medias / awesome-ai-repos](https://github.com/26medias/awesome-ai-repos/blob/main/domains/productivity.md) (Awesome list): Incluido en Productivity, junto a otros proyectos de agentes.
+- [RelatedRepos — seedance-skill](https://relatedrepos.com/gh/robonuggets/seedance-skill) (Índice automático): Friday aparece como repositorio relacionado.
+- [RelatedRepos — marp-slides](https://relatedrepos.com/gh/robonuggets/marp-slides) (Índice automático): Friday entre las alternativas y repos relacionados.
+- [RelatedRepos — public-apis](https://relatedrepos.com/gh/blurred-machine/public-apis) (Índice automático): Friday como repositorio comparable.
+- [RelatedRepos — NESTstack](https://relatedrepos.com/gh/cindiekinzz-coder/NESTstack) (Índice automático): Friday dentro de las recomendaciones relacionadas.
+- [RelatedRepos — engineering-figure-agent](https://relatedrepos.com/gh/heyu-233/engineering-figure-agent) (Índice automático): Otra página del índice donde Friday aparece recomendado.
+- [X — Dan Kornas](https://x.com/DanKornas/status/2089484918602551423) (Publicación social): Publicación con la tarjeta directa del repositorio.
+- [X — Dan Kornas, continuación](https://x.com/DanKornas/status/2089485089788821932) (Publicación social): Segundo post del hilo, con enlace explícito a GitHub.
+- [cunningfolkmedia / claude-jarvis](https://github.com/cunningfolkmedia/claude-jarvis) (Fork de GitHub): Fork público que conserva contenido y atribución del proyecto.
+- [LeiGagit / personal-secretary](https://github.com/LeiGagit/personal-secretary) (Inspiración): Su README reconoce a Friday como inspiración.
+- [VibeWatch — AI Agent Digest](https://github.com/vibewatch/vibewatch.github.io/blob/main/docs/twitter/ai-agent/2026-08-18.md) (Digest): Analiza su arquitectura, memoria persistente e integraciones.
+- [tom-doerr / repo_posts](https://github.com/tom-doerr/repo_posts/blob/main/docs/_posts/2026-08-15-missingus3r-friday-showcase.md) (Publicación): Entrada dedicada: un asistente autoevolutivo hecho con Claude Code.
+- [Soham407 / studio-kickstart](https://github.com/Soham407/studio-kickstart) (Colección de recursos): Reutiliza parte de la documentación de Friday y enlaza el repo original.
+- [phantomts / personal-brain-mcp](https://github.com/phantomts/personal-brain-mcp) (Inspiración): Su README nombra a Friday en “Origin and credit”.
+- [Fatih Soysal — Claude Kodlu Yapay Zeka Asistanı](https://fatihsoysal.com/blog/missingus3r-friday-showcase-claude-kodlu-yapay-zeka-asistani/) (Artículo editorial): Artículo en turco dedicado a Friday, con enlace al repositorio.
+- [IManss-ai / StartupResearch](https://github.com/IManss-ai/StartupResearch/blob/master/outputs/2026-04-12-github-trending.md) (GitHub Trending): Registro de destacados de GitHub cuando Friday tenía 21 estrellas.
+- [Ouou-Aobai / ai-knowledge-base](https://github.com/Ouou-Aobai/ai-knowledge-base/blob/main/v1-skeleton/knowledge/enriched/github-2026-04-19-enriched.json) (Base de conocimiento): La incorporó con descripción técnica y relevancia de 0,9.
+- [git-awesome — 35 Claude Code skills](https://github.com/sirbrasscat/git-awesome/blob/master/content/videos/2026-04-19-35-claude-code-skills-on-github.md) (Índice · GitHub): Indexa Friday entre los repositorios mencionados en un video de Claude Code.
+- [github-trend-monitor — métricas de GitHub](https://github.com/nottobeaproblem/github-trend-monitor/blob/main/data/metrics/metrics_2026-04-13.csv) (Datos · GitHub Trending): Registro histórico de Friday con 34 estrellas en la categoría AI Agent.
+
+## Contacto
+
+Lista de espera y propuestas para sumarse al equipo: formulario en https://tinymoonlabs.com/#seat · Issues y pull requests en los repositorios de cada producto.
