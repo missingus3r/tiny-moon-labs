@@ -17,10 +17,20 @@ Tiny Moon Labs es un lab con base en Montevideo, Uruguay, que construye producto
 
 - **[Friday](https://missingus3r.github.io/friday-showcase/)**: un asistente personal que trabaja de día y de noche sobre Claude Code y te habla por Telegram. [Código](https://github.com/missingus3r/friday-showcase)
 - **[Capsule](https://missingus3r.github.io/CAPSULE/)**: una red libre y descentralizada para mandar archivos y publicar sitios, sin cuenta y sin pedir permiso. [Código](https://github.com/missingus3r/CAPSULE)
-- **[AlphaTube](https://github.com/missingus3r/alphatube)**: YouTube en la pantalla de Android Auto, con tu cuenta, para usar con el auto estacionado.
-- **[AlphaDisney](https://github.com/missingus3r/alphadisney)**: Disney+ en la pantalla de Android Auto, con tu cuenta, para usar con el auto estacionado.
 
 Todos los productos, reunidos en un solo lugar: [tml-the-hub](https://github.com/missingus3r/tml-the-hub).
+
+## AlphaSuite
+
+Apps livianas, todas con el mismo diseño: las de escritorio están hechas casi todas con Tauri 2, Rust y SolidJS. En el sitio: [tinymoonlabs.com/#alphasuite](https://tinymoonlabs.com/#alphasuite).
+
+- **[AlphaTerm](https://github.com/missingus3r/AlphaTerm)**: una terminal para Windows y Linux pensada para trabajar con varios agentes de IA a la vez.
+- **[AlphaDisk](https://github.com/missingus3r/AlphaDisk)**: búsqueda de archivos instantánea y uso de disco para Windows y Linux, en una sola ventana.
+- **AlphaMarkets**: cripto, acciones, metales y monedas en tiempo real, en widgets que mueves y agrandas. Código: próximamente.
+- **AlphaSavings**: cuentas de ahorro, plazos fijos, inversiones y metas, sincronizadas entre el escritorio y el celular. En construcción.
+- **AlphaHouse**: un mapa de los barrios caros de Montevideo y de los barrios privados de Canelones y Maldonado, con Claude buscando propiedades. Código privado.
+- **[AlphaTube](https://github.com/missingus3r/alphatube)**: YouTube en la pantalla de Android Auto, con tu cuenta, para usar con el auto estacionado.
+- **[AlphaDisney](https://github.com/missingus3r/alphadisney)**: Disney+ en la pantalla de Android Auto, con tu cuenta, para usar con el auto estacionado.
 
 ## En el taller
 

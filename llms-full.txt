@@ -8,6 +8,16 @@ Sitio: https://tinymoonlabs.com — también en https://tml.uy y https://tml.com
 
 - [Friday](https://missingus3r.github.io/friday-showcase/): asistente personal que trabaja de día y de noche sobre Claude Code y conversa por Telegram; tareas programadas, memoria persistente y un cuaderno de reglas que aprende de cada error. Código: https://github.com/missingus3r/friday-showcase
 - [Capsule](https://missingus3r.github.io/CAPSULE/): red libre y descentralizada para mandar archivos y publicar sitios con dirección .capsule, sin cuenta ni identidad; cifrado en el navegador, funciona sin Internet (en la misma wifi o en un archivo en un pendrive). Código: https://github.com/missingus3r/CAPSULE
+
+## AlphaSuite
+
+AlphaSuite reúne las apps Alpha de Tiny Moon Labs: apps livianas, todas con el mismo diseño. Las de escritorio están hechas casi todas con Tauri 2, Rust y SolidJS; las de Android Auto llevan la cuenta del usuario a la pantalla del auto. Sección del sitio: https://tinymoonlabs.com/#alphasuite
+
+- [AlphaTerm](https://github.com/missingus3r/AlphaTerm): terminal para Windows y Linux pensada para trabajar con varios agentes de IA a la vez (Claude Code, Codex, Antigravity, OpenCode): consumo en vivo, diff de lo que cambió cada agente, guardián que pregunta antes de borrar, paneles en mosaico, predicciones de comandos y navegador integrado. Versión 0.8.4, licencia MIT.
+- [AlphaDisk](https://github.com/missingus3r/AlphaDisk): búsqueda de archivos instantánea y uso de disco para Windows y Linux en una sola ventana: filtros por tipo, tamaño, fecha y carpeta, mapa del disco, archivos más grandes y limpieza que solo manda a la papelera. Versión 0.2.2, licencia MIT.
+- AlphaMarkets: panel de mercados en tiempo real para Windows (cripto, acciones, metales y monedas, también en pesos uruguayos) en widgets que se mueven y se agrandan, con alertas de precio, señales técnicas (RSI y media de 50 días) y mapa de calor por valor de mercado. Versión 0.2.3; el código todavía no está publicado.
+- AlphaSavings: cuentas de ahorro, plazos fijos, inversiones y metas en pesos y en dólares, sincronizadas entre el escritorio (Windows) y el celular (Android). En construcción; el código todavía no está publicado.
+- AlphaHouse: mapa de los barrios caros de Montevideo y de los barrios privados de Canelones y Maldonado, con Claude buscando propiedades y poniéndolas como pines. Versión 0.7.0; código privado.
 - [AlphaTube](https://github.com/missingus3r/alphatube): app para Android que muestra YouTube en la pantalla de Android Auto, con la cuenta del usuario, para usar con el auto estacionado; al moverse el auto, Android Auto cierra la pantalla y el audio sigue. Código: https://github.com/missingus3r/alphatube
 - [AlphaDisney](https://github.com/missingus3r/alphadisney): app para Android que muestra Disney+ en la pantalla de Android Auto, con la cuenta del usuario y el video protegido con DRM, para usar con el auto estacionado. Código: https://github.com/missingus3r/alphadisney
 
@@ -68,7 +78,61 @@ Una red libre y descentralizada para mandar archivos y publicar sitios, sin cuen
 
 Sitio: https://missingus3r.github.io/CAPSULE/ · Código: https://github.com/missingus3r/CAPSULE
 
-## AlphaTube
+## AlphaSuite
+
+Apps livianas, todas con el mismo diseño. AlphaSuite reúne las apps Alpha de Tiny Moon Labs. Las de escritorio están hechas casi todas con Tauri 2, Rust y SolidJS: pesan poco, arrancan rápido y se manejan igual. Las de Android Auto llevan tu cuenta a la pantalla del auto.
+
+### AlphaTerm (Windows y Linux · 0.8.4 · MIT)
+
+Una terminal pensada para trabajar con varios agentes de IA a la vez.
+
+- Abre Claude Code, Codex, Antigravity u OpenCode y muestra en vivo cuánto consumió cada uno.
+- Te muestra lo que cambió cada agente y te pregunta antes de que borre archivos.
+- Pestañas y paneles en mosaico, predicciones de comandos y un navegador integrado.
+
+Código: https://github.com/missingus3r/AlphaTerm
+
+### AlphaDisk (Windows y Linux · 0.2.2 · MIT)
+
+Encuentra cualquier archivo mientras escribes y te muestra qué está llenando el disco.
+
+- Búsqueda instantánea con filtros por tipo, tamaño, fecha y carpeta.
+- Mapa del disco, los archivos más grandes y limpieza de cachés y temporales.
+- Borrar solo manda a la papelera, y las carpetas del sistema no se tocan.
+
+Código: https://github.com/missingus3r/AlphaDisk
+
+### AlphaMarkets (Windows · 0.2.3)
+
+Cripto, acciones, metales y monedas en tiempo real, en widgets que mueves y agrandas.
+
+- Precios en vivo, también en pesos uruguayos.
+- Alertas de precio y señales técnicas (RSI y media de 50 días).
+- Mapa de calor por valor de mercado y el horario extendido de la bolsa de Nueva York.
+
+Código: próximamente.
+
+### AlphaSavings (Windows y Android · 0.1)
+
+Tus cuentas de ahorro, plazos fijos, inversiones y metas, en pesos y en dólares.
+
+- Depósitos y retiros, con cuánto cambió desde la última vez.
+- Metas con fecha: cuánto falta y cuánto ahorrar por mes y por semana.
+- Todo sincronizado entre el escritorio y el celular.
+
+En construcción. Código: próximamente.
+
+### AlphaHouse (Windows · 0.7.0)
+
+Un mapa de los barrios caros de Montevideo y de los barrios privados de Canelones y Maldonado.
+
+- Trae los avisos de los barrios que marcas en el mapa.
+- En la terminal de al lado le pides a Claude que busque lo demás.
+- Cada propiedad aparece como un pin en el mapa.
+
+Código privado.
+
+### AlphaTube (Android Auto · 0.3 · MIT)
 
 YouTube en la pantalla de Android Auto, con tu cuenta, para ver videos con el auto estacionado.
 
@@ -78,7 +142,7 @@ YouTube en la pantalla de Android Auto, con tu cuenta, para ver videos con el au
 
 Código: https://github.com/missingus3r/alphatube
 
-## AlphaDisney
+### AlphaDisney (Android Auto · 0.3 · MIT)
 
 Disney+ en la pantalla de Android Auto, con tu cuenta, para ver películas y series con el auto estacionado.
 
@@ -130,7 +194,7 @@ Se va a equivocar. Por eso diseñamos nuestros productos para que el error se ve
 
 ### ¿Puedo ver el código?
 
-Sí. Los repositorios de todos nuestros productos son públicos, en GitHub .
+Sí, de casi todo. Los repositorios de Friday, Capsule y de la mayoría de las apps de AlphaSuite son públicos, en GitHub. Algunas apps de AlphaSuite todavía no publicaron su código.
 
 ### ¿Cuánto cuestan?
 

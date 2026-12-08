@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tiny Moon Labs — productos de IA y sistemas de IA a medida en Uruguay</title>
-<meta name="description" content="Tiny Moon Labs es un laboratorio de Montevideo, Uruguay, que construye productos de software abiertos para la era de los modelos de IA: Friday, un asistente personal sobre Claude Code, y Capsule, una red libre y descentralizada para compartir archivos y publicar sitios. También diseña e implementa sistemas de IA a medida para empresas públicas y privadas de Uruguay y para personas: agentes, modelos en servidores propios, APIs de IA y asistentes con datos internos.">
-<meta name="keywords" content="Tiny Moon Labs, TML, inteligencia artificial, IA, LLM, modelos de lenguaje, agentes de IA, asistente personal, Claude Code, Friday, Capsule, AlphaTube, AlphaDisney, Android Auto, archivo en vidrio, almacenamiento en vidrio, Project Silica, mano biónica, mano robótica, electromiografía, EMG, red descentralizada, código abierto, open source, Uruguay, Montevideo, Latinoamérica, IA a medida, empresa de inteligencia artificial Uruguay, implementar IA en empresas, consultoría IA Montevideo, sistemas de agentes, harness de agentes, LLM local, vLLM, Ollama, LM Studio, FastAPI, API de IA, RAG, IA sector público Uruguay">
+<meta name="description" content="Tiny Moon Labs es un laboratorio de Montevideo, Uruguay, que construye productos de software abiertos para la era de los modelos de IA: Friday, un asistente personal sobre Claude Code, Capsule, una red libre y descentralizada para compartir archivos y publicar sitios, y AlphaSuite, apps livianas de escritorio y de Android. También diseña e implementa sistemas de IA a medida para empresas públicas y privadas de Uruguay y para personas: agentes, modelos en servidores propios, APIs de IA y asistentes con datos internos.">
+<meta name="keywords" content="Tiny Moon Labs, TML, inteligencia artificial, IA, LLM, modelos de lenguaje, agentes de IA, asistente personal, Claude Code, Friday, Capsule, AlphaSuite, AlphaTerm, AlphaDisk, AlphaMarkets, AlphaSavings, AlphaHouse, AlphaTube, AlphaDisney, Tauri, Android Auto, archivo en vidrio, almacenamiento en vidrio, Project Silica, mano biónica, mano robótica, electromiografía, EMG, red descentralizada, código abierto, open source, Uruguay, Montevideo, Latinoamérica, IA a medida, empresa de inteligencia artificial Uruguay, implementar IA en empresas, consultoría IA Montevideo, sistemas de agentes, harness de agentes, LLM local, vLLM, Ollama, LM Studio, FastAPI, API de IA, RAG, IA sector público Uruguay">
 <meta name="author" content="Tiny Moon Labs">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="theme-color" content="#07090f">
@@ -21,7 +21,7 @@
 <meta property="og:locale" content="es_UY">
 <meta property="og:url" content="https://tinymoonlabs.com/">
 <meta property="og:title" content="Tiny Moon Labs — productos para la era de los modelos">
-<meta property="og:description" content="Laboratorio de Montevideo que construye productos de software abiertos (Friday, Capsule) y sistemas de IA a medida para empresas, organismos y personas de Uruguay.">
+<meta property="og:description" content="Laboratorio de Montevideo que construye productos de software abiertos (Friday, Capsule, AlphaSuite) y sistemas de IA a medida para empresas, organismos y personas de Uruguay.">
 <meta property="og:image" content="https://tinymoonlabs.com/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -107,6 +107,7 @@
   {
    "@type": "SoftwareApplication",
    "name": "AlphaTube",
+   "isPartOf": {"@type": "CreativeWork", "name": "AlphaSuite"},
    "url": "https://github.com/missingus3r/alphatube",
    "applicationCategory": "MultimediaApplication",
    "operatingSystem": "Android",
@@ -123,6 +124,7 @@
   {
    "@type": "SoftwareApplication",
    "name": "AlphaDisney",
+   "isPartOf": {"@type": "CreativeWork", "name": "AlphaSuite"},
    "url": "https://github.com/missingus3r/alphadisney",
    "applicationCategory": "MultimediaApplication",
    "operatingSystem": "Android",
@@ -132,6 +134,82 @@
    "sameAs": [
     "https://github.com/missingus3r/alphadisney"
    ],
+   "publisher": {
+    "@id": "https://tinymoonlabs.com/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "AlphaTerm",
+   "url": "https://github.com/missingus3r/AlphaTerm",
+   "applicationCategory": "DeveloperApplication",
+   "operatingSystem": "Windows, Linux",
+   "isAccessibleForFree": true,
+   "isPartOf": {"@type": "CreativeWork", "name": "AlphaSuite"},
+   "description": "Terminal para Windows y Linux pensada para trabajar con varios agentes de IA a la vez (Claude Code, Codex, Antigravity, OpenCode): pestañas y paneles en mosaico, predicciones de comandos, diff de lo que cambió cada agente y un guardián que pregunta antes de borrar. Tauri 2, Rust y SolidJS; licencia MIT.",
+   "image": "https://tinymoonlabs.com/assets/alphaterm.png",
+   "sameAs": [
+    "https://github.com/missingus3r/AlphaTerm"
+   ],
+   "publisher": {
+    "@id": "https://tinymoonlabs.com/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "AlphaDisk",
+   "url": "https://github.com/missingus3r/AlphaDisk",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Windows, Linux",
+   "isAccessibleForFree": true,
+   "isPartOf": {"@type": "CreativeWork", "name": "AlphaSuite"},
+   "description": "Búsqueda de archivos instantánea y uso de disco en una sola ventana: filtros por tipo, tamaño, fecha y carpeta, mapa del disco, archivos más grandes y limpieza segura (solo manda a la papelera). Tauri 2, Rust y SolidJS; licencia MIT.",
+   "image": "https://tinymoonlabs.com/assets/alphadisk.png",
+   "sameAs": [
+    "https://github.com/missingus3r/AlphaDisk"
+   ],
+   "publisher": {
+    "@id": "https://tinymoonlabs.com/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "AlphaMarkets",
+   "url": "https://tinymoonlabs.com/#alphasuite",
+   "applicationCategory": "FinanceApplication",
+   "operatingSystem": "Windows",
+   "isAccessibleForFree": true,
+   "isPartOf": {"@type": "CreativeWork", "name": "AlphaSuite"},
+   "description": "Panel de mercados en tiempo real para Windows: cripto, acciones, metales y monedas, también en pesos uruguayos, en widgets que se mueven y se agrandan, con alertas de precio, señales técnicas y mapa de calor. Tauri 2, Rust y SolidJS.",
+   "image": "https://tinymoonlabs.com/assets/alphamarkets.png",
+   "publisher": {
+    "@id": "https://tinymoonlabs.com/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "AlphaSavings",
+   "url": "https://tinymoonlabs.com/#alphasuite",
+   "applicationCategory": "FinanceApplication",
+   "operatingSystem": "Windows, Android",
+   "isAccessibleForFree": true,
+   "isPartOf": {"@type": "CreativeWork", "name": "AlphaSuite"},
+   "description": "Cuentas de ahorro, plazos fijos, inversiones y metas en pesos y en dólares, sincronizadas entre el escritorio y el celular. En construcción.",
+   "image": "https://tinymoonlabs.com/assets/alphasavings.png",
+   "publisher": {
+    "@id": "https://tinymoonlabs.com/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "AlphaHouse",
+   "url": "https://tinymoonlabs.com/#alphasuite",
+   "applicationCategory": "LifestyleApplication",
+   "operatingSystem": "Windows",
+   "isAccessibleForFree": true,
+   "isPartOf": {"@type": "CreativeWork", "name": "AlphaSuite"},
+   "description": "Mapa de los barrios caros de Montevideo y de los barrios privados de Canelones y Maldonado, con Claude buscando propiedades y poniéndolas como pines en el mapa.",
+   "image": "https://tinymoonlabs.com/assets/alphahouse.svg",
    "publisher": {
     "@id": "https://tinymoonlabs.com/#org"
    }
@@ -201,7 +279,7 @@
      "name": "¿Puedo ver el código?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Sí. Los repositorios de todos nuestros productos son públicos, en GitHub."
+      "text": "Sí, de casi todo. Los repositorios de Friday, Capsule y de la mayoría de las apps de AlphaSuite son públicos, en GitHub. Algunas apps de AlphaSuite todavía no publicaron su código."
      }
     },
     {
@@ -390,6 +468,32 @@
   .prod.alphatube li::before{background:#ff3b30}
   .prod.alphadisney li::before{background:#7fd8ff}
   .prod .cta{align-self:end;display:flex;flex-wrap:wrap;gap:8px}
+  /* AlphaSuite: la misma tarjeta, más chica, de a tres por fila en una grilla de 6 columnas (cada una
+     ocupa 2). Las filas que quedan cortas se centran a mano con grid-column; el subgrid de .prod sigue
+     alineando lista y botones dentro de cada fila */
+  .alpha{background:radial-gradient(70% 60% at 50% 0%,rgba(63,208,182,.12),transparent 70%)}
+  .alpha .group{display:block;text-align:center;margin:50px 0 20px}
+  .alpha .head + .group{margin-top:0}
+  .suite{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}
+  .suite .prod{grid-column:span 2;padding:28px 26px 24px}
+  .suite.five .prod:nth-child(4){grid-column:2 / span 2}
+  .suite.two .prod:nth-child(1){grid-column:2 / span 2}
+  .suite .prod .mark{width:52px;height:52px;border-radius:13px}
+  .suite .prod h3{font-size:clamp(26px,2.3vw,31px)}
+  .suite .prod .meta{display:block;margin-top:6px;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+  .suite .prod .tag{font-size:17px;margin:18px 0 12px}
+  .suite .prod ul{font-size:14.5px;margin-bottom:22px}
+  .suite .prod li::before{top:14px}
+  .suite .cta .state{align-self:center}
+  .prod.alphaterm li::before{background:#3b82f6}
+  .prod.alphadisk li::before{background:#f5a623}
+  .prod.alphamarkets li::before{background:#d9a441}
+  .prod.alphasavings li::before{background:#3dd68c}
+  .prod.alphahouse li::before{background:#3dd68c}
+  @media (max-width:1060px){
+    .suite .prod,.suite.five .prod:nth-child(4),.suite.two .prod:nth-child(1){grid-column:span 3}
+    .suite.five .prod:nth-child(5){grid-column:2 / span 4}
+  }
   /* en el taller: un proyecto que todavía es demo, debajo de la grilla de productos que ya funcionan */
   .lab-next{margin-top:48px;text-align:center}
   .proj.wide{margin-top:14px;display:grid;grid-template-columns:auto 1fr auto;gap:26px;align-items:center;color:var(--ink);text-decoration:none;text-align:left}
@@ -464,12 +568,17 @@
     .intro,.way,.jar{grid-template-columns:1fr;gap:30px}
     .way:nth-of-type(even) .art{order:0}
     .trio,.shelf,.duo{grid-template-columns:1fr}
+    .suite{grid-template-columns:1fr}
+    .suite .prod,.suite.five .prod:nth-child(4),.suite.five .prod:nth-child(5),.suite.two .prod:nth-child(1){grid-column:auto}
     .prod{padding:26px 22px 24px}
     .proj.wide{grid-template-columns:1fr;gap:14px}
     .clip{width:264px}
     /* el menú tiene dos links (Proyectos, IA a medida): se mantienen visibles también en el celular */
     header nav a{margin-left:0}
     header nav a + a{margin-left:14px}
+  }
+  @media (max-width:520px){
+    header nav a.opt{display:none}
     header .btn{padding:9px 14px;font-size:11px;margin-left:0}
     #road,#traveller{display:none}
     .dock svg{display:block}
@@ -502,7 +611,7 @@
 
 <header>
   <div class="logo"><svg width="26" height="26" viewBox="-37 -37 74 74"><use href="#moon"/></svg>Tiny Moon Labs</div>
-  <nav><a href="#productos">Proyectos</a><a href="a-medida.html">IA a medida</a></nav>
+  <nav><a href="#productos">Proyectos</a><a class="opt" href="#alphasuite">AlphaSuite</a><a href="a-medida.html">IA a medida</a></nav>
 </header>
 
 <section class="hero">
@@ -533,7 +642,7 @@
     <div class="head">
       <span class="eyebrow">Productos de Tiny Moon Labs</span>
       <h2>Los primeros, ya funcionando.</h2>
-      <p>Friday, Capsule, AlphaTube y AlphaDisney son los primeros productos de Tiny Moon Labs. Todos son de código abierto y se pueden usar hoy.</p>
+      <p>Friday y Capsule son los primeros productos de Tiny Moon Labs. Los dos son de código abierto y se pueden usar hoy. Más abajo está <a href="#alphasuite" style="color:var(--teal)">AlphaSuite</a>, nuestra suite de apps.</p>
     </div>
     <div class="duo">
       <article class="prod friday">
@@ -555,26 +664,6 @@
           <li>Funciona sin Internet: en la misma red wifi, o en un archivo que llevas en un pendrive.</li>
         </ul>
         <div class="cta"><a class="btn" href="https://missingus3r.github.io/CAPSULE/" target="_blank" rel="noopener">Conocer Capsule</a><a class="btn ghost" href="https://github.com/missingus3r/CAPSULE" target="_blank" rel="noopener">Repositorio</a></div>
-      </article>
-      <article class="prod alphatube">
-        <div class="top"><img class="mark" src="assets/alphatube.svg" alt="" width="64" height="64"><h3>AlphaTube</h3></div>
-        <p class="tag">YouTube en la pantalla de Android Auto, con tu cuenta, para ver videos con el auto estacionado.</p>
-        <ul>
-          <li>Tus suscripciones, tu historial y tu Premium, en la pantalla del auto.</li>
-          <li>Se controla tocando la pantalla, con la barra propia o con los botones del volante.</li>
-          <li>Al arrancar, Android Auto cierra la pantalla y el audio sigue sonando.</li>
-        </ul>
-        <div class="cta"><a class="btn" href="https://github.com/missingus3r/alphatube" target="_blank" rel="noopener">Repositorio</a></div>
-      </article>
-      <article class="prod alphadisney">
-        <div class="top"><img class="mark" src="assets/alphadisney.svg" alt="" width="64" height="64"><h3>AlphaDisney</h3></div>
-        <p class="tag">Disney+ en la pantalla de Android Auto, con tu cuenta, para ver películas y series con el auto estacionado.</p>
-        <ul>
-          <li>Tus perfiles y tu lista, con el video protegido reproduciéndose en el auto.</li>
-          <li>Barra de avance en la tarjeta de medios y control desde el volante.</li>
-          <li>Al arrancar, Android Auto cierra la pantalla y el audio sigue sonando.</li>
-        </ul>
-        <div class="cta"><a class="btn" href="https://github.com/missingus3r/alphadisney" target="_blank" rel="noopener">Repositorio</a></div>
       </article>
     </div>
     <!-- servicio: sistemas de IA a medida para organizaciones y personas (página propia con formulario) -->
@@ -604,6 +693,92 @@
 </section>
 
 
+
+<section class="band products alpha" id="alphasuite">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">AlphaSuite</span>
+      <h2>Apps livianas, todas con el mismo diseño.</h2>
+      <p>AlphaSuite reúne las apps Alpha de Tiny Moon Labs. Las de escritorio están hechas casi todas con Tauri 2, Rust y SolidJS: pesan poco, arrancan rápido y se manejan igual. Las de Android Auto llevan tu cuenta a la pantalla del auto.</p>
+    </div>
+    <span class="eyebrow group">Para tu escritorio</span>
+    <div class="suite five">
+        <article class="prod alphaterm">
+          <div class="top"><img class="mark" src="assets/alphaterm.png" alt="" width="52" height="52"><div><h3>AlphaTerm</h3><span class="meta">Windows y Linux · 0.8.4 · MIT</span></div></div>
+          <p class="tag">Una terminal pensada para trabajar con varios agentes de IA a la vez.</p>
+          <ul>
+            <li>Abre Claude Code, Codex, Antigravity u OpenCode y muestra en vivo cuánto consumió cada uno.</li>
+            <li>Te muestra lo que cambió cada agente y te pregunta antes de que borre archivos.</li>
+            <li>Pestañas y paneles en mosaico, predicciones de comandos y un navegador integrado.</li>
+          </ul>
+          <div class="cta"><a class="btn" href="https://github.com/missingus3r/AlphaTerm" target="_blank" rel="noopener">Repositorio</a></div>
+        </article>
+        <article class="prod alphadisk">
+          <div class="top"><img class="mark" src="assets/alphadisk.png" alt="" width="52" height="52"><div><h3>AlphaDisk</h3><span class="meta">Windows y Linux · 0.2.2 · MIT</span></div></div>
+          <p class="tag">Encuentra cualquier archivo mientras escribes y te muestra qué está llenando el disco.</p>
+          <ul>
+            <li>Búsqueda instantánea con filtros por tipo, tamaño, fecha y carpeta.</li>
+            <li>Mapa del disco, los archivos más grandes y limpieza de cachés y temporales.</li>
+            <li>Borrar solo manda a la papelera, y las carpetas del sistema no se tocan.</li>
+          </ul>
+          <div class="cta"><a class="btn" href="https://github.com/missingus3r/AlphaDisk" target="_blank" rel="noopener">Repositorio</a></div>
+        </article>
+        <article class="prod alphamarkets">
+          <div class="top"><img class="mark" src="assets/alphamarkets.png" alt="" width="52" height="52"><div><h3>AlphaMarkets</h3><span class="meta">Windows · 0.2.3</span></div></div>
+          <p class="tag">Cripto, acciones, metales y monedas en tiempo real, en widgets que mueves y agrandas.</p>
+          <ul>
+            <li>Precios en vivo, también en pesos uruguayos.</li>
+            <li>Alertas de precio y señales técnicas (RSI y media de 50 días).</li>
+            <li>Mapa de calor por valor de mercado y el horario extendido de la bolsa de Nueva York.</li>
+          </ul>
+          <div class="cta"><span class="state idea">Código próximamente</span></div>
+        </article>
+        <article class="prod alphasavings">
+          <div class="top"><img class="mark" src="assets/alphasavings.png" alt="" width="52" height="52"><div><h3>AlphaSavings</h3><span class="meta">Windows y Android · 0.1</span></div></div>
+          <p class="tag">Tus cuentas de ahorro, plazos fijos, inversiones y metas, en pesos y en dólares.</p>
+          <ul>
+            <li>Depósitos y retiros, con cuánto cambió desde la última vez.</li>
+            <li>Metas con fecha: cuánto falta y cuánto ahorrar por mes y por semana.</li>
+            <li>Todo sincronizado entre el escritorio y el celular.</li>
+          </ul>
+          <div class="cta"><span class="state idea">Próximamente</span></div>
+        </article>
+        <article class="prod alphahouse">
+          <div class="top"><img class="mark" src="assets/alphahouse.svg" alt="" width="52" height="52"><div><h3>AlphaHouse</h3><span class="meta">Windows · 0.7.0</span></div></div>
+          <p class="tag">Un mapa de los barrios caros de Montevideo y de los barrios privados de Canelones y Maldonado.</p>
+          <ul>
+            <li>Trae los avisos de los barrios que marcas en el mapa.</li>
+            <li>En la terminal de al lado le pides a Claude que busque lo demás.</li>
+            <li>Cada propiedad aparece como un pin en el mapa.</li>
+          </ul>
+          <div class="cta"><span class="state idea">Código privado</span></div>
+        </article>
+    </div>
+    <span class="eyebrow group">Para el auto</span>
+    <div class="suite two">
+        <article class="prod alphatube">
+          <div class="top"><img class="mark" src="assets/alphatube.svg" alt="" width="64" height="64"><div><h3>AlphaTube</h3><span class="meta">Android Auto · 0.3 · MIT</span></div></div>
+          <p class="tag">YouTube en la pantalla de Android Auto, con tu cuenta, para ver videos con el auto estacionado.</p>
+          <ul>
+          <li>Tus suscripciones, tu historial y tu Premium, en la pantalla del auto.</li>
+          <li>Se controla tocando la pantalla, con la barra propia o con los botones del volante.</li>
+          <li>Al arrancar, Android Auto cierra la pantalla y el audio sigue sonando.</li>
+          </ul>
+          <div class="cta"><a class="btn" href="https://github.com/missingus3r/alphatube" target="_blank" rel="noopener">Repositorio</a></div>
+        </article>
+          <article class="prod alphadisney">
+          <div class="top"><img class="mark" src="assets/alphadisney.svg" alt="" width="64" height="64"><div><h3>AlphaDisney</h3><span class="meta">Android Auto · 0.3 · MIT</span></div></div>
+          <p class="tag">Disney+ en la pantalla de Android Auto, con tu cuenta, para ver películas y series con el auto estacionado.</p>
+          <ul>
+          <li>Tus perfiles y tu lista, con el video protegido reproduciéndose en el auto.</li>
+          <li>Barra de avance en la tarjeta de medios y control desde el volante.</li>
+          <li>Al arrancar, Android Auto cierra la pantalla y el audio sigue sonando.</li>
+          </ul>
+          <div class="cta"><a class="btn" href="https://github.com/missingus3r/alphadisney" target="_blank" rel="noopener">Repositorio</a></div>
+        </article>
+    </div>
+  </div>
+</section>
 
 <section class="band butter latam" id="latam">
   <div class="wrap intro">
@@ -647,7 +822,7 @@
       <details><summary>¿Qué es Tiny Moon Labs?</summary><p>Un laboratorio chico, en Montevideo, que construye productos de software y los publica abiertos para que cualquiera los use.</p></details>
       <details><summary>¿Por qué ahora?</summary><p>Porque los modelos de lenguaje ya son capaces de sostener trabajo real, y casi todo lo que los rodea está todavía por construirse.</p></details>
       <details><summary>¿Y si un modelo se equivoca?</summary><p>Se va a equivocar. Por eso diseñamos nuestros productos para que el error se vea, se corrija y no se repita.</p></details>
-      <details><summary>¿Puedo ver el código?</summary><p>Sí. Los repositorios de todos nuestros productos son públicos, <a href="https://github.com/missingus3r" target="_blank" rel="noopener">en GitHub</a>.</p></details>
+      <details><summary>¿Puedo ver el código?</summary><p>Sí, de casi todo. Los repositorios de Friday, Capsule y de la mayoría de las apps de AlphaSuite son públicos, <a href="https://github.com/missingus3r" target="_blank" rel="noopener">en GitHub</a>. Algunas apps de AlphaSuite todavía no publicaron su código.</p></details>
       <details><summary>¿Cuánto cuestan?</summary><p>Los productos son abiertos y se pueden usar libremente. Los sistemas de IA a medida se cotizan según el proyecto, y la primera charla es sin costo.</p></details>
       <details><summary>¿Hacen sistemas de IA a medida para empresas?</summary><p>Sí. Diseñamos e implementamos agentes, modelos que corren en tus propios servidores, APIs de IA y asistentes con tus datos internos, para empresas públicas y privadas de Uruguay y para personas. <a href="a-medida.html">Ver cómo trabajamos</a>.</p></details>
       <details><summary>¿Puedo proponer una idea o colaborar?</summary><p>Sí. Abre un issue o un pull request en el repositorio de cualquiera de los productos; leemos todo.</p></details>
@@ -774,6 +949,7 @@
     const pts = [[W*.80, 150]];
     pts.push([W*.06, mid(document.querySelector('.intro'))]);
     pts.push([W*.95, mid(document.querySelector('.duo'))]);
+    pts.push([W*.04, mid(document.querySelector('.suite'))]);
     document.querySelectorAll('.way').forEach((w,i) => pts.push([i%2 ? W*.05 : W*.95, mid(w)]));
     pts.push([W*.95, mid(document.querySelector('.latam'))]);
     pts.push([W*.93, top(document.querySelector('.press')) + 120]);
@@ -826,7 +1002,9 @@
   gsap.from('.latam .intro > div:last-child > *', {y:22, opacity:0, stagger:.08, duration:.8, ease:'power3.out', scrollTrigger:{trigger:'.latam', start:'top 72%'}});
   gsap.from('.sky .ln', {drawSVG:'0%', duration:1.4, ease:'power2.inOut', stagger:.18, scrollTrigger:{trigger:'.sky', start:'top 76%'}});
   gsap.from('.sky .city', {opacity:0, stagger:.1, duration:.6, scrollTrigger:{trigger:'.sky', start:'top 76%'}});
-  gsap.from('.prod', {y:46, opacity:0, stagger:.14, duration:.9, ease:'power3.out', scrollTrigger:{trigger:'.duo', start:'top 82%'}});
+  gsap.from('.duo .prod', {y:46, opacity:0, stagger:.14, duration:.9, ease:'power3.out', scrollTrigger:{trigger:'.duo', start:'top 82%'}});
+  gsap.from('.alpha .head > *', {y:22, opacity:0, stagger:.09, duration:.8, ease:'power3.out', scrollTrigger:{trigger:'.alpha', start:'top 75%'}});
+  gsap.utils.toArray('.suite').forEach(g => gsap.from(g.querySelectorAll('.prod'), {y:46, opacity:0, stagger:.12, duration:.9, ease:'power3.out', scrollTrigger:{trigger:g, start:'top 84%'}}));
   gsap.from('.lab-next > *', {y:36, opacity:0, stagger:.12, duration:.9, ease:'power3.out', scrollTrigger:{trigger:'.lab-next', start:'top 88%'}});
   gsap.from('.press .head > *', {y:22, opacity:0, stagger:.09, duration:.8, ease:'power3.out', scrollTrigger:{trigger:'.press', start:'top 75%'}});
   gsap.from('.rail', {y:30, opacity:0, stagger:.15, duration:.9, ease:'power3.out', scrollTrigger:{trigger:'.rail', start:'top 88%'}});
