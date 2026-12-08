@@ -383,7 +383,7 @@
   @keyframes spin{to{rotate:360deg}}
 
   /* glass surfaces with a light that follows the cursor (Spotlight Card, 21st.dev) */
-  .card,.proj,.prod,.clip,.console{position:relative;overflow:hidden;border:1px solid var(--rule);border-radius:18px;background:linear-gradient(165deg,rgba(255,255,255,.085),rgba(255,255,255,.02)),var(--bg2)}
+  .card,.proj,.prod,.clip,.console{position:relative;z-index:6;overflow:hidden;border:1px solid var(--rule);border-radius:18px;background:linear-gradient(165deg,rgba(255,255,255,.085),rgba(255,255,255,.02)),var(--bg2)}
   .card::before,.proj::before,.prod::before,.clip::before,.console::before{content:"";position:absolute;inset:0;background:radial-gradient(380px circle at var(--mx,50%) var(--my,0%),rgba(63,208,182,.26),transparent 62%);opacity:0;transition:opacity .35s;pointer-events:none}
   .card:hover::before,.proj:hover::before,.prod:hover::before,.clip:hover::before,.console:hover::before{opacity:1}
   .card > *,.proj > *,.prod > *,.clip > *{position:relative}
@@ -512,7 +512,6 @@
   .press .head p{max-width:52ch;margin:0 auto 22px;color:var(--soft)}
   .rail{overflow:hidden;padding:8px 0 16px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
   .press .rail{position:relative;z-index:6}  /* la luna viajera (z 5) pasa por detrás de las cintas */
-  .suite .prod{position:relative;z-index:6}  /* la luna viajera (z 5) pasa por detrás de las tarjetas de AlphaSuite */
   .rail + .rail{margin-top:6px}
   .nsList{list-style:none;columns:2;gap:28px;font-size:15px;color:var(--soft)} .nsList li{break-inside:avoid;padding:6px 0} .nsList a{color:var(--ink)}
   .track{display:flex;width:max-content;animation:drift 80s linear infinite}
