@@ -27,7 +27,7 @@ Apps livianas, todas con el mismo diseño: las de escritorio están hechas casi 
 - **[AlphaTerm](https://github.com/missingus3r/AlphaTerm)**: una terminal para Windows y Linux pensada para trabajar con varios agentes de IA a la vez.
 - **[AlphaDisk](https://github.com/missingus3r/AlphaDisk)**: búsqueda de archivos instantánea y uso de disco para Windows y Linux, en una sola ventana.
 - **[AlphaMarkets](https://github.com/missingus3r/alphamarkets)**: cripto, acciones, metales y monedas en tiempo real, en widgets que mueves y agrandas.
-- **[AlphaSavings](https://github.com/missingus3r/alphasavings-android)**: cuentas de ahorro, plazos fijos, inversiones y metas, sincronizadas entre el escritorio y el celular. Android ya disponible; Windows en camino.
+- **AlphaSavings** ([Windows](https://github.com/missingus3r/alphasavings) · [Android](https://github.com/missingus3r/alphasavings-android)): cuentas de ahorro, plazos fijos, inversiones y metas, sincronizadas entre el escritorio y el celular.
 - **AlphaHouse**: un mapa de los barrios caros de Montevideo y de los barrios privados de Canelones y Maldonado, con Claude buscando propiedades. Código privado.
 - **[AlphaTube](https://github.com/missingus3r/alphatube)**: YouTube en la pantalla de Android Auto, con tu cuenta, para usar con el auto estacionado.
 - **[AlphaDisney](https://github.com/missingus3r/alphadisney)**: Disney+ en la pantalla de Android Auto, con tu cuenta, para usar con el auto estacionado.

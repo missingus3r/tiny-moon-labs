@@ -193,10 +193,10 @@
    "url": "https://tinymoonlabs.com/#alphasuite",
    "applicationCategory": "FinanceApplication",
    "operatingSystem": "Windows, Android",
-   "codeRepository": "https://github.com/missingus3r/alphasavings-android",
+   "codeRepository": ["https://github.com/missingus3r/alphasavings", "https://github.com/missingus3r/alphasavings-android"],
    "isAccessibleForFree": true,
    "isPartOf": {"@type": "CreativeWork", "name": "AlphaSuite"},
-   "description": "Cuentas de ahorro, plazos fijos, inversiones y metas en pesos y en dólares, sincronizadas entre el escritorio y el celular, con mercados en vivo. Android 0.3; la versión de Windows está en camino.",
+   "description": "Cuentas de ahorro, plazos fijos, inversiones y metas en pesos y en dólares, sincronizadas entre el escritorio y el celular, con mercados en vivo. Windows 0.1 y Android 0.3.",
    "image": "https://tinymoonlabs.com/assets/alphasavings.png",
    "publisher": {
     "@id": "https://tinymoonlabs.com/#org"
@@ -512,6 +512,7 @@
   .press .head p{max-width:52ch;margin:0 auto 22px;color:var(--soft)}
   .rail{overflow:hidden;padding:8px 0 16px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
   .press .rail{position:relative;z-index:6}  /* la luna viajera (z 5) pasa por detrás de las cintas */
+  .suite .prod{position:relative;z-index:6}  /* la luna viajera (z 5) pasa por detrás de las tarjetas de AlphaSuite */
   .rail + .rail{margin-top:6px}
   .nsList{list-style:none;columns:2;gap:28px;font-size:15px;color:var(--soft)} .nsList li{break-inside:avoid;padding:6px 0} .nsList a{color:var(--ink)}
   .track{display:flex;width:max-content;animation:drift 80s linear infinite}
@@ -736,14 +737,14 @@
           <div class="cta"><a class="btn" href="https://github.com/missingus3r/alphamarkets" target="_blank" rel="noopener">Repositorio</a></div>
         </article>
         <article class="prod alphasavings">
-          <div class="top"><img class="mark" src="assets/alphasavings.png" alt="" width="52" height="52"><div><h3>AlphaSavings</h3><span class="meta">Android · 0.3 · MIT</span></div></div>
+          <div class="top"><img class="mark" src="assets/alphasavings.png" alt="" width="52" height="52"><div><h3>AlphaSavings</h3><span class="meta">Windows y Android · MIT</span></div></div>
           <p class="tag">Tus cuentas de ahorro, plazos fijos, inversiones y metas, en pesos y en dólares.</p>
           <ul>
             <li>Plazos fijos con la tasa del banco y el interés ganado hasta hoy, e inversiones con su rendimiento.</li>
             <li>Metas con fecha: cuánto falta y cuánto ahorrar por mes y por semana.</li>
             <li>Mercados en vivo y todo sincronizado entre el escritorio y el celular con tu propia base.</li>
           </ul>
-          <div class="cta"><a class="btn" href="https://github.com/missingus3r/alphasavings-android" target="_blank" rel="noopener">Repositorio Android</a></div>
+          <div class="cta"><a class="btn" href="https://github.com/missingus3r/alphasavings" target="_blank" rel="noopener">Windows</a> <a class="btn" href="https://github.com/missingus3r/alphasavings-android" target="_blank" rel="noopener">Android</a></div>
         </article>
         <article class="prod alphahouse">
           <div class="top"><img class="mark" src="assets/alphahouse.svg" alt="" width="52" height="52"><div><h3>AlphaHouse</h3><span class="meta">Windows · 0.7.0</span></div></div>
